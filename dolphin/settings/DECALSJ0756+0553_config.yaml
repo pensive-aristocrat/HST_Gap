@@ -1,0 +1,67 @@
+lens_name: DECALSJ0756+0553
+band:
+- F814W
+model:
+  lens:
+  - EPL
+  - SHEAR_GAMMA_PSI
+  lens_light:
+  - SERSIC_ELLIPSE
+  source_light:
+  - SERSIC_ELLIPSE
+  - SHAPELETS
+  point_source:
+  - LENSED_POSITION
+lens_option:
+  centroid_init:
+  - -0.188207873255112
+  - 0.6241594090016634
+  centroid_bound: 0.2
+lens_light_option:
+  fix:
+    0:
+      n_sersic: 4.0
+source_light_option:
+  n_max:
+  - 6
+point_source_option:
+  ra_init:
+  - 0.5286196322132377
+  - -0.5669958267384514
+  - -0.06527396445044609
+  - 0.5221917156035691
+  dec_init:
+  - 0.996511246425241
+  - 0.9505327555262967
+  - -0.07575677937844766
+  - 0.6060542350275814
+  bound: 0.2
+satellites:
+  centroid_init: []
+  centroid_bound: 0.25
+guess_params:
+  lens:
+    0:
+      theta_E: 0.6822568645318632
+numeric_option:
+  supersampling_factor:
+  - 3
+fitting:
+  pso: true
+  pso_settings:
+    num_particle: 50
+    num_iteration: 50
+  psf_iteration: true
+  psf_iteration_settings:
+    stacking_method: median
+    num_iter: 50
+    psf_iter_factor: 0.5
+    keep_psf_variance_map: true
+    psf_symmetry: 4
+    block_center_neighbour: 0.449995051252429
+    error_map_radius: 0.449995051252429
+  sampling: false
+  sampler: emcee
+  sampler_settings: null
+mask:
+  provided: true

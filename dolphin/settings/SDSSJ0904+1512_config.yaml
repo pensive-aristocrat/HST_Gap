@@ -1,0 +1,74 @@
+lens_name: SDSSJ0904+1512
+band:
+- F814W
+model:
+  lens:
+  - SIE
+  - SHEAR_GAMMA_PSI
+  lens_light:
+  - SERSIC_ELLIPSE
+  - SERSIC_ELLIPSE
+  source_light:
+  - SERSIC_ELLIPSE
+  - SHAPELETS
+  point_source:
+  - LENSED_POSITION
+kwargs_likelihood:
+  check_bounds: true
+  source_position_likelihood: true
+  source_position_tolerance: 0.001
+  source_position_sigma: 0.005
+lens_option:
+  centroid_init:
+  - -1.5236198912668466
+  - 1.5385428697176409
+  centroid_bound: 0.2
+lens_light_option:
+  fix:
+    0:
+      n_sersic: 4.0
+  prior_lens_light_ellip: 15
+source_light_option:
+  n_max:
+  - -1
+point_source_option:
+  ra_init:
+  - -2.0216583661020913
+  - -1.1269280014232432
+  dec_init:
+  - 1.9562241807476755
+  - 1.4668801560353895
+  bound: 0.2
+satellites:
+  centroid_init: []
+  centroid_bound: 0.25
+guess_params:
+  lens:
+    0:
+      theta_E: 0.5265564437074542
+numeric_option:
+  supersampling_factor:
+  - 3
+fitting:
+  pso: true
+  pso_settings:
+    num_particle: 50
+    num_iteration: 50
+  psf_iteration: true
+  psf_iteration_settings:
+    stacking_method: median
+    num_iter: 20
+    psf_iter_factor: 0.5
+    keep_psf_variance_map: true
+    psf_symmetry: 4
+    block_center_neighbour: 0.5099019513592693
+    error_map_radius: 0.5099019513592693
+  sampling: false
+  sampler: emcee
+  sampler_settings: null
+mask:
+  provided: true
+kwargs_constraints:
+  joint_lens_with_light: [[0, 0, [center_x, center_y]]]
+  num_point_source_list: [2]
+  solver_type: NONE

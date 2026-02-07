@@ -1,0 +1,68 @@
+lens_name: J14491105-2025393
+band:
+- F814W
+model:
+  lens:
+  - EPL
+  - SHEAR_GAMMA_PSI
+  lens_light:
+  - SERSIC_ELLIPSE
+  source_light:
+  - SERSIC_ELLIPSE
+  - SHAPELETS
+  point_source:
+  - LENSED_POSITION
+lens_option:
+  centroid_init:
+  - 2.763111811054868
+  - 1.090688961021314
+  centroid_bound: 0.2
+lens_light_option:
+  fix:
+    0:
+      n_sersic: 4.0
+source_light_option:
+  n_max:
+  - -1
+point_source_option:
+  ra_init:
+  - 2.8819284621609267
+  - 2.5718071342459425
+  - 3.469490617106363
+  dec_init:
+  - 0.7187083122090199
+  - 1.8158444857837508
+  - 1.235622066010877
+  bound: 0.2
+satellites:
+  centroid_init: []
+  centroid_bound: 0.25
+guess_params:
+  lens:
+    0:
+      theta_E: 0.6205184086572815
+numeric_option:
+  supersampling_factor:
+  - 3
+fitting:
+  pso: true
+  pso_settings:
+    num_particle: 50
+    num_iteration: 50
+  psf_iteration: true
+  psf_iteration_settings:
+    stacking_method: median
+    num_iter: 20
+    psf_iter_factor: 0.5
+    keep_psf_variance_map: true
+    psf_symmetry: 4
+    block_center_neighbour: 0.5344374827347684
+    error_map_radius: 0.5344374827347684
+  sampling: true
+  sampler: emcee
+  sampler_settings:
+    n_burn: 0
+    n_run: 1000
+    walkerRatio: 2
+mask:
+  provided: true

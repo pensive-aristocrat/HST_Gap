@@ -1,0 +1,60 @@
+lens_name: lensed_quasar
+band:
+- F814W
+model:
+  lens:
+  - EPL
+  - SHEAR_GAMMA_PSI
+  lens_light:
+  - SERSIC_ELLIPSE
+  source_light:
+  - SERSIC_ELLIPSE
+  - SHAPELETS
+  point_source:
+  - LENSED_POSITION
+lens_option:
+  centroid_init:
+  - -0.16008935988030437
+  - 0.03994080056331972
+  centroid_bound: 0.2
+lens_light_option:
+  fix:
+    0:
+      n_sersic: 4.0
+source_light_option:
+  n_max:
+  - 6
+point_source_option:
+  ra_init:
+  - 0.4802680796409138
+  - 0.1598230001460359
+  - -0.6805092599176747
+  - -0.5200795514880268
+  dec_init:
+  - -0.11982240168995872
+  - 0.6800588031823716
+  - 0.5197482097704862
+  - -0.44019208446788327
+  bound: 0.2
+satellites:
+  centroid_init: []
+  centroid_bound: 0.25
+guess_params:
+  lens:
+    0:
+      theta_E: 0.6708862847220125
+numeric_option:
+  supersampling_factor:
+  - 3
+fitting:
+  pso: true
+  pso_settings:
+    num_particle: 50
+    num_iteration: 50
+  psf_iteration: false
+  psf_iteration_settings: null
+  sampling: false
+  sampler: emcee
+  sampler_settings: null
+mask:
+  provided: true

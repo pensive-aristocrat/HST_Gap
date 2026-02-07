@@ -1,0 +1,3 @@
+JF566W010
+JF569G010
+#lens_system ; commented out names will be ignored
