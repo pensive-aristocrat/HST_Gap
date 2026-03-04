@@ -1,1 +1,4 @@
 dolphin/outputs/
+dolphin/trained_nn/
+doubles_parallel_model.ipynb
+Row_wise_paper_plotting.ipynb

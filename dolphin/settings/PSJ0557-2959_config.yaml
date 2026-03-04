@@ -17,10 +17,12 @@ kwargs_likelihood:
   check_bounds: true
   source_position_likelihood: true
   source_position_tolerance: 0.001
-  source_position_sigma: 0.005
+  source_position_sigma: 0.0001
 lens_option:
-  limit_mass_pa_from_light: 15
-  limit_mass_q_from_light: 0.1
+  centroid_init:
+  - -2.9129988853821267
+  - 2.961032892811322
+  centroid_bound: 0.2
 lens_light_option:
   fix:
     0:
@@ -50,7 +52,9 @@ fitting:
   pso: true
   pso_settings:
     num_particle: 100
-    num_iteration: 500
+    num_iteration: 1000
+    threadCount: 20
+    mpi: false
   psf_iteration: true
   psf_iteration_settings:
     stacking_method: median
@@ -66,7 +70,8 @@ fitting:
 mask:
   provided: true
 kwargs_constraints:
-  joint_lens_with_light: [[0, 0, [center_x, center_y]]]
+  joint_lens_with_light: [[0, 0, [center_x, center_y, e1, e2]]]
+  joint_lens_light_with_lens_light: [[0, 1, [center_x, center_y, e1, e2]]]
   joint_source_with_point_source: [[0, 0, [center_x, center_y]]]
   num_point_source_list: [2]
-  solver_type: NONE
+  solver_type: ELLIPSE
