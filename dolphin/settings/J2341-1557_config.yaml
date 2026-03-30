@@ -15,6 +15,7 @@ model:
   - LENSED_POSITION
 kwargs_likelihood:
   check_bounds: true
+  force_no_add_image: true
   source_position_likelihood: true
   source_position_tolerance: 0.001
   source_position_sigma: 0.0001
@@ -53,20 +54,27 @@ fitting:
   pso_settings:
     num_particle: 100
     num_iteration: 1000
-    threadCount: 20
-    mpi: false
+    threadCount: 10
   psf_iteration: true
   psf_iteration_settings:
     stacking_method: median
-    num_iter: 50
+    num_iter: 100
     psf_iter_factor: 0.5
     keep_psf_variance_map: true
     psf_symmetry: 4
     block_center_neighbour: 0.4743416490252271
     error_map_radius: 0.4743416490252271
-  sampling: false
+  sampling: true
   sampler: emcee
-  sampler_settings: null
+  sampler_settings:
+    n_burn: 0
+    n_run: 10
+    walkerRatio: 8
+    threadCount: 10
+    progress: true
+    backend_filename: /home/nihal/Jupyter/Double HST Lenses Modelling/hst_gap_modelling/dolphin/settings/emcee_backend/J2341-1557_emcee_backend.h5
+    start_from_backend: false
+    init_samples: null
 mask:
   provided: true
 kwargs_constraints:
@@ -74,4 +82,4 @@ kwargs_constraints:
   joint_lens_light_with_lens_light: [[0, 1, [center_x, center_y, e1, e2]]]
   joint_source_with_point_source: [[0, 0, [center_x, center_y]]]
   num_point_source_list: [2]
-  solver_type: ELLIPSE
+  solver_type: NONE
