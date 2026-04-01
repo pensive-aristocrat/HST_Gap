@@ -13,12 +13,6 @@ model:
   - SHAPELETS
   point_source:
   - LENSED_POSITION
-kwargs_likelihood:
-  check_bounds: true
-  force_no_add_image: true
-  source_position_likelihood: true
-  source_position_tolerance: 0.001
-  source_position_sigma: 0.0001
 lens_option:
   centroid_init:
   - 1.4733239332666541
@@ -83,3 +77,9 @@ kwargs_constraints:
   joint_source_with_point_source: [[0, 0, [center_x, center_y]]]
   num_point_source_list: [2]
   solver_type: NONE
+kwargs_likelihood:
+  check_bounds: true
+  force_no_add_image: true
+  source_position_likelihood: true
+  source_position_tolerance: 0.001
+  source_position_sigma: 0.0001
