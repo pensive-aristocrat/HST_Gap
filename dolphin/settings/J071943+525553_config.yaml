@@ -18,6 +18,8 @@ lens_option:
   - -2.7470566786903032
   - 2.512188326547344
   centroid_bound: 0.2
+  limit_mass_pa_from_light: 15
+  limit_mass_q_from_light: 0.1
 lens_light_option:
   fix:
     0:
