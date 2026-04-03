@@ -1,0 +1,1444 @@
+Optimizing model for J1623+7533 with recipe: galaxy-quasar.
+Optimizing model for J0339-6121 with recipe: galaxy-quasar.
+Optimizing model for J1233-0227 with recipe: galaxy-quasar.
+Optimizing model for J0643+2725 with recipe: galaxy-quasar.
+Optimizing model for PSJ0557-2959 with recipe: galaxy-quasar.
+Optimizing model for J2132+2603 with recipe: galaxy-quasar.
+Optimizing model for J0259-2338 with recipe: galaxy-quasar.
+Optimizing model for J0833+0331 with recipe: galaxy-quasar.
+Optimizing model for SDSSJ1458-0202 with recipe: galaxy-quasar.
+Optimizing model for J2015+0707 with recipe: galaxy-quasar.
+Optimizing model for J0734+1915 with recipe: galaxy-quasar.
+Optimizing model for J2308+3201 with recipe: galaxy-quasar.
+Optimizing model for J2146-0047 with recipe: galaxy-quasar.
+Optimizing model for J0440-0905 with recipe: galaxy-quasar.
+Optimizing model for J154736+824512 with recipe: galaxy-quasar.
+Optimizing model for J0123-0455 with recipe: galaxy-quasar.
+Optimizing model for PSJ2122-1621 with recipe: galaxy-quasar.
+Optimizing model for J0140+4107 with recipe: galaxy-quasar.
+Optimizing model for SDSSJ0946+1835 with recipe: galaxy-quasar.
+Optimizing model for WISE2329-1258 with recipe: galaxy-quasar.
+Optimizing model for WISE2304-2214 with recipe: galaxy-quasar.
+Optimizing model for A2213-2652 with recipe: galaxy-quasar.
+Optimizing model for J0526-3933 with recipe: galaxy-quasar.
+Optimizing model for J1041+1710 with recipe: galaxy-quasar.
+Optimizing model for J0544+4350 with recipe: galaxy-quasar.
+Optimizing model for J2305+3714 with recipe: galaxy-quasar.
+Optimizing model for J0740+0635 with recipe: galaxy-quasar.
+Optimizing model for J0247+7706 with recipe: galaxy-quasar.
+Optimizing model for VDESJ0404-3625 with recipe: galaxy-quasar.
+Optimizing model for J0904+3343 with recipe: galaxy-quasar.
+Optimizing model for J0028+0631 with recipe: galaxy-quasar.
+Optimizing model for J0203+1612 with recipe: galaxy-quasar.
+Optimizing model for J0013+5119 with recipe: galaxy-quasar.
+Optimizing model for J0635+6452 with recipe: galaxy-quasar.
+Optimizing model for J0937+5835 with recipe: galaxy-quasar.
+Optimizing model for J2147-1340 with recipe: galaxy-quasar.
+Optimizing model for J0329-0208 with recipe: galaxy-quasar.
+Optimizing model for J2341-1557 with recipe: galaxy-quasar.
+Optimizing model for J0628-7448 with recipe: galaxy-quasar.
+Optimizing model for J1949+7732 with recipe: galaxy-quasar.
+Optimizing model for J0504-2446 with recipe: galaxy-quasar.
+Optimizing model for DECALSJ0446-3102 with recipe: galaxy-quasar.
+Optimizing model for SDSSJ1131+1915 with recipe: galaxy-quasar.
+Optimizing model for SDSSJ1650+4251 with recipe: galaxy-quasar.
+Optimizing model for J212132-082609 with recipe: galaxy-quasar.
+Optimizing model for J0246-1845 with recipe: galaxy-quasar.
+Optimizing model for J0921+3020 with recipe: galaxy-quasar.
+Optimizing model for ULASJ0820+0812 with recipe: galaxy-quasar.
+Optimizing model for J1432+5104 with recipe: galaxy-quasar.
+Optimizing model for DECALSJ0422-1427 with recipe: galaxy-quasar.
+Optimizing model for WGD2021-4115 with recipe: galaxy-quasar.
+Optimizing model for UNIONSJ0943+3532 with recipe: galaxy-quasar.
+Optimizing model for J1008+0929 with recipe: galaxy-quasar.
+Optimizing model for J1640+1045 with recipe: galaxy-quasar.
+Optimizing model for J0907+6224 with recipe: galaxy-quasar.
+Optimizing model for J0150-4041 with recipe: galaxy-quasar.
+Optimizing model for J1307+0642 with recipe: galaxy-quasar.
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Computing the PSO ...
+Converged after 234 iterations!
+Best fit found:  -3772.261597763616 [0.6219654321874749, 0.16135081549815464, 0.23800940853576494, 0.3832942367301948, 0.5268865561001472, -0.36745415475400056, -0.05232088837237818, 0.09707562686265668, 0.10000076378279181, 0.3195671580753402, -0.2992576052796566, 1.3513463395674028, -1.3049255909651492, 0.6429512491455132, 2.2798539321818607, 0.976416554676504, 2.116450391340363, -1.325684206024458, -0.6365316707160835]
+-1.1832690080814354 reduced X^2 of best position
+-3772.261597763616 log likelihood
+6376 effective number of data points
+[{'theta_E': 0.6219654321874749, 'gamma': 2.0, 'e1': 0.3195671580753402, 'e2': -0.2992576052796566, 'center_x': 1.3513463395674028, 'center_y': -1.3049255909651492}, {'gamma_ext': 0.16135081549815464, 'psi_ext': 0.23800940853576494, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.3832942367301948, 'n_sersic': 0.5268865561001472, 'e1': -0.36745415475400056, 'e2': -0.05232088837237818, 'center_x': 1.4584565618048149, 'center_y': -1.3997059855430325}, {'amp': 1, 'n_max': -1, 'beta': 0.09707562686265668, 'center_x': 1.4584565618048149, 'center_y': -1.3997059855430325}] source result
+[{'amp': 1, 'R_sersic': 0.10000076378279181, 'n_sersic': 4.0, 'e1': 0.3195671580753402, 'e2': -0.2992576052796566, 'center_x': 1.3513463395674028, 'center_y': -1.3049255909651492}, {'amp': 1, 'R_sersic': 0.6429512491455132, 'n_sersic': 2.2798539321818607, 'e1': 0.3195671580753402, 'e2': -0.2992576052796566, 'center_x': 1.3513463395674028, 'center_y': -1.3049255909651492}] lens light result
+[{'ra_image': array([0.97641655, 2.11645039]), 'dec_image': array([-1.32568421, -0.63653167]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+22339.805513858795 time used for  PSO
+===================
+iteration of step 1 gave best reconstruction.
+log likelihood before: -3772.2101035582327 and log likelihood after: -3735.5305078396286
+Computing the PSO ...
+Converged after 416 iterations!
+Best fit found:  -4205.4234141772085 [0.7986234518237613, 2.1012408329369636e-08, 0.0831902131830103, 0.22612624001962164, 1.5339746307167021, 0.49983513775328, 0.2532345416029977, 0.09250809715233997, 1.3422097578132086, -0.15887285394562278, -0.00327342052611224, 0.10114463905897396, -0.02796557650996065, 0.10000037903916566, 7.999896684800571, 0.22237647876522076, -0.619220585789507, -0.4029896025941435, 0.8680079690245557]
+-1.3276790573566561 reduced X^2 of best position
+-4205.4234141772085 log likelihood
+6335 effective number of data points
+[{'theta_E': 0.7986234518237613, 'gamma': 2.0, 'e1': -0.15887285394562278, 'e2': -0.00327342052611224, 'center_x': 0.10114463905897396, 'center_y': -0.02796557650996065}, {'gamma_ext': 2.1012408329369636e-08, 'psi_ext': 0.0831902131830103, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.22612624001962164, 'n_sersic': 1.5339746307167021, 'e1': 0.49983513775328, 'e2': 0.2532345416029977, 'center_x': -0.06150110286254945, 'center_y': 0.3058138951345706}, {'amp': 1, 'n_max': -1, 'beta': 0.09250809715233997, 'center_x': -0.06150110286254945, 'center_y': 0.3058138951345706}] source result
+[{'amp': 1, 'R_sersic': 1.3422097578132086, 'n_sersic': 4.0, 'e1': -0.15887285394562278, 'e2': -0.00327342052611224, 'center_x': 0.10114463905897396, 'center_y': -0.02796557650996065}, {'amp': 1, 'R_sersic': 0.10000037903916566, 'n_sersic': 7.999896684800571, 'e1': -0.15887285394562278, 'e2': -0.00327342052611224, 'center_x': 0.10114463905897396, 'center_y': -0.02796557650996065}] lens light result
+[{'ra_image': array([ 0.22237648, -0.61922059]), 'dec_image': array([-0.4029896 ,  0.86800797]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+23909.542245864868 time used for  PSO
+===================
+iteration of step 1 gave best reconstruction.
+log likelihood before: -4188.081601705702 and log likelihood after: -4018.4472976210454
+Computing the PSO ...
+Converged after 391 iterations!
+Best fit found:  -2349.994733549126 [0.6465586118496526, 0.04033324559989987, 0.7084148248465787, 0.14877674517034878, 0.5000049959438229, -0.4874453866447753, -0.38974474607723314, 0.09992393407136765, 0.4760257499834793, 0.18626172293402501, 0.0962438699830954, 2.0358320299947557, -1.9543201260449445, 0.10000075795467166, 7.999912453036536, 1.8564890228082593, 2.1282841950762874, -0.9458673842254768, -2.2521568354330515]
+-1.3143147279357528 reduced X^2 of best position
+-2349.994733549126 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6465586118496526, 'gamma': 2.0, 'e1': 0.18626172293402501, 'e2': 0.0962438699830954, 'center_x': 2.0358320299947557, 'center_y': -1.9543201260449445}, {'gamma_ext': 0.04033324559989987, 'psi_ext': 0.7084148248465787, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.14877674517034878, 'n_sersic': 0.5000049959438229, 'e1': -0.4874453866447753, 'e2': -0.38974474607723314, 'center_x': 2.0120674809621404, 'center_y': -1.6960246390647822}, {'amp': 1, 'n_max': -1, 'beta': 0.09992393407136765, 'center_x': 2.0120674809621404, 'center_y': -1.6960246390647822}] source result
+[{'amp': 1, 'R_sersic': 0.4760257499834793, 'n_sersic': 4.0, 'e1': 0.18626172293402501, 'e2': 0.0962438699830954, 'center_x': 2.0358320299947557, 'center_y': -1.9543201260449445}, {'amp': 1, 'R_sersic': 0.10000075795467166, 'n_sersic': 7.999912453036536, 'e1': 0.18626172293402501, 'e2': 0.0962438699830954, 'center_x': 2.0358320299947557, 'center_y': -1.9543201260449445}] lens light result
+[{'ra_image': array([1.85648902, 2.1282842 ]), 'dec_image': array([-0.94586738, -2.25215684]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+24993.282433271408 time used for  PSO
+===================
+iteration of step 1 gave best reconstruction.
+log likelihood before: -2349.9946996744784 and log likelihood after: -2343.736595160067
+Computing the PSO ...
+Converged after 338 iterations!
+Best fit found:  -7102.8082275207735 [1.0777545113170168, 1.5987146713331466e-08, -0.12322515720963581, 0.2552861701629955, 0.5000895717811321, 0.0897434861935657, -0.14878567061059186, 0.098884013083528, 0.10001205263213668, 0.02584805553676864, 0.027795097682798198, -4.038389561186758, 3.9563177548141573, 0.9327657611423744, 4.080320012502759, -3.4906024905429676, -5.247353859032753, 3.6222483864627297, 4.890670397371783]
+-2.2279825054958513 reduced X^2 of best position
+-7102.8082275207735 log likelihood
+6376 effective number of data points
+[{'theta_E': 1.0777545113170168, 'gamma': 2.0, 'e1': 0.02584805553676864, 'e2': 0.027795097682798198, 'center_x': -4.038389561186758, 'center_y': 3.9563177548141573}, {'gamma_ext': 1.5987146713331466e-08, 'psi_ext': -0.12322515720963581, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.2552861701629955, 'n_sersic': 0.5000895717811321, 'e1': 0.0897434861935657, 'e2': -0.14878567061059186, 'center_x': -4.402071518495298, 'center_y': 4.208369514176636}, {'amp': 1, 'n_max': -1, 'beta': 0.098884013083528, 'center_x': -4.402071518495298, 'center_y': 4.208369514176636}] source result
+[{'amp': 1, 'R_sersic': 0.10001205263213668, 'n_sersic': 4.0, 'e1': 0.02584805553676864, 'e2': 0.027795097682798198, 'center_x': -4.038389561186758, 'center_y': 3.9563177548141573}, {'amp': 1, 'R_sersic': 0.9327657611423744, 'n_sersic': 4.080320012502759, 'e1': 0.02584805553676864, 'e2': 0.027795097682798198, 'center_x': -4.038389561186758, 'center_y': 3.9563177548141573}] lens light result
+[{'ra_image': array([-3.49060249, -5.24735386]), 'dec_image': array([3.62224839, 4.8906704 ]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+25884.241771936417 time used for  PSO
+===================
+iteration of step 5 gave best reconstruction.
+log likelihood before: -7100.60036872981 and log likelihood after: -6817.205829432774
+Computing the PSO ...
+Converged after 442 iterations!
+Best fit found:  -2682.234929531747 [0.4054143885391164, 3.306628786183302e-08, -0.13202750723718945, 0.49999819385827327, 3.667704020226111, -0.0961819837278271, -0.10551039422663759, 0.09824440835704529, 0.4987029524297672, -0.0007582114949693574, -0.01715257328271399, 1.4314857859150312, -1.3972548930563788, 0.1000013577958676, 7.999961227209552, 1.2240484931122437, 1.7493176458714883, -1.65207646196778, -1.024853331014014]
+-1.5119700842907255 reduced X^2 of best position
+-2682.234929531747 log likelihood
+3548 effective number of data points
+[{'theta_E': 0.4054143885391164, 'gamma': 2.0, 'e1': -0.0007582114949693574, 'e2': -0.01715257328271399, 'center_x': 1.4314857859150312, 'center_y': -1.3972548930563788}, {'gamma_ext': 3.306628786183302e-08, 'psi_ext': -0.13202750723718945, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.49999819385827327, 'n_sersic': 3.667704020226111, 'e1': -0.0961819837278271, 'e2': -0.10551039422663759, 'center_x': 1.4831225229827272, 'center_y': -1.3354970260078365}, {'amp': 1, 'n_max': -1, 'beta': 0.09824440835704529, 'center_x': 1.4831225229827272, 'center_y': -1.3354970260078365}] source result
+[{'amp': 1, 'R_sersic': 0.4987029524297672, 'n_sersic': 4.0, 'e1': -0.0007582114949693574, 'e2': -0.01715257328271399, 'center_x': 1.4314857859150312, 'center_y': -1.3972548930563788}, {'amp': 1, 'R_sersic': 0.1000013577958676, 'n_sersic': 7.999961227209552, 'e1': -0.0007582114949693574, 'e2': -0.01715257328271399, 'center_x': 1.4314857859150312, 'center_y': -1.3972548930563788}] lens light result
+[{'ra_image': array([1.22404849, 1.74931765]), 'dec_image': array([-1.65207646, -1.02485333]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+28827.065737724304 time used for  PSO
+===================
+iteration of step 5 gave best reconstruction.
+log likelihood before: -2679.926876978422 and log likelihood after: -2510.954569046433
+Computing the PSO ...
+Converged after 200 iterations!
+Best fit found:  -6757.521239224 [1.079685678122285, 2.0533175132893728e-08, -0.12615364278837213, 0.2403925588831131, 0.5000113796231944, 0.1076270099672809, -0.16905744482157783, 0.09875984792302374, 0.10000814698092347, 0.028862382837845157, 0.023768001374971672, -4.041317881920037, 3.9549632108959436, 0.8517200772069031, 4.190778252525408, -3.4916100281617335, -5.2468643080695765, 3.6214386329108375, 4.892467347509998]
+-2.119674165377666 reduced X^2 of best position
+-6757.521239224 log likelihood
+6376 effective number of data points
+[{'theta_E': 1.079685678122285, 'gamma': 2.0, 'e1': 0.028862382837845157, 'e2': 0.023768001374971672, 'center_x': -4.041317881920037, 'center_y': 3.9549632108959436}, {'gamma_ext': 2.0533175132893728e-08, 'psi_ext': -0.12615364278837213, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.2403925588831131, 'n_sersic': 0.5000113796231944, 'e1': 0.1076270099672809, 'e2': -0.16905744482157783, 'center_x': -4.404156368000272, 'center_y': 4.206247966420127}, {'amp': 1, 'n_max': -1, 'beta': 0.09875984792302374, 'center_x': -4.404156368000272, 'center_y': 4.206247966420127}] source result
+[{'amp': 1, 'R_sersic': 0.10000814698092347, 'n_sersic': 4.0, 'e1': 0.028862382837845157, 'e2': 0.023768001374971672, 'center_x': -4.041317881920037, 'center_y': 3.9549632108959436}, {'amp': 1, 'R_sersic': 0.8517200772069031, 'n_sersic': 4.190778252525408, 'e1': 0.028862382837845157, 'e2': 0.023768001374971672, 'center_x': -4.041317881920037, 'center_y': 3.9549632108959436}] lens light result
+[{'ra_image': array([-3.49161003, -5.24686431]), 'dec_image': array([3.62143863, 4.89246735]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+10861.810608386993 time used for  PSO
+===================
+iteration of step 3 gave best reconstruction.
+log likelihood before: -6755.020058966994 and log likelihood after: -6732.143232318997
+Computing the PSO ...
+Converged after 467 iterations!
+Best fit found:  -2009.9797595142766 [0.670702237406927, 0.08872257036382793, -0.031157198309562352, 0.19842072188733073, 2.857903933945417, -0.11214748758297934, -0.4999723881745956, 0.10019429893433668, 1.4560982251470687, 0.08003528815079246, -0.11148587571140106, -1.3901541868048253, 1.4025939110218255, 0.1000007254748024, 7.9999458992909025, -0.5228526517980102, -1.777990643637946, 1.8671020785408845, 1.2005507403471871]
+-1.1241497536433314 reduced X^2 of best position
+-2009.9797595142766 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.670702237406927, 'gamma': 2.0, 'e1': 0.08003528815079246, 'e2': -0.11148587571140106, 'center_x': -1.3901541868048253, 'center_y': 1.4025939110218255}, {'gamma_ext': 0.08872257036382793, 'psi_ext': -0.031157198309562352, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.19842072188733073, 'n_sersic': 2.857903933945417, 'e1': -0.11214748758297934, 'e2': -0.4999723881745956, 'center_x': -1.0383946028353361, 'center_y': 1.6601065125377727}, {'amp': 1, 'n_max': -1, 'beta': 0.10019429893433668, 'center_x': -1.0383946028353361, 'center_y': 1.6601065125377727}] source result
+[{'amp': 1, 'R_sersic': 1.4560982251470687, 'n_sersic': 4.0, 'e1': 0.08003528815079246, 'e2': -0.11148587571140106, 'center_x': -1.3901541868048253, 'center_y': 1.4025939110218255}, {'amp': 1, 'R_sersic': 0.1000007254748024, 'n_sersic': 7.9999458992909025, 'e1': 0.08003528815079246, 'e2': -0.11148587571140106, 'center_x': -1.3901541868048253, 'center_y': 1.4025939110218255}] lens light result
+[{'ra_image': array([-0.52285265, -1.77799064]), 'dec_image': array([1.86710208, 1.20055074]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+38718.76790690422 time used for  PSO
+===================
+iteration of step 1 gave best reconstruction.
+log likelihood before: -2009.9789230351612 and log likelihood after: -1969.7617005211023
+Computing the PSO ...
+Converged after 454 iterations!
+Best fit found:  -10728.802921404775 [1.0094629377233788, 6.823567875230661e-09, 0.06610646716954913, 0.4722073648969206, 1.0652138875116186, 0.05937922626449882, 0.3536377738423047, 0.0993337497828183, 0.9300829651054816, 0.06326968212586907, -0.1566464193500706, 3.3474097090317185, -3.285920498916602, 0.9626094498395557, 0.5000011103370687, 2.369496171420397, 3.977168763975609, -4.297795986870148, -3.010677711309938]
+-2.1509227989985513 reduced X^2 of best position
+-10728.802921404775 log likelihood
+9976 effective number of data points
+[{'theta_E': 1.0094629377233788, 'gamma': 2.0, 'e1': 0.06326968212586907, 'e2': -0.1566464193500706, 'center_x': 3.3474097090317185, 'center_y': -3.285920498916602}, {'gamma_ext': 6.823567875230661e-09, 'psi_ext': 0.06610646716954913, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.4722073648969206, 'n_sersic': 1.0652138875116186, 'e1': 0.05937922626449882, 'e2': 0.3536377738423047, 'center_x': 3.075938720540472, 'center_y': -3.5133901058006516}, {'amp': 1, 'n_max': -1, 'beta': 0.0993337497828183, 'center_x': 3.075938720540472, 'center_y': -3.5133901058006516}] source result
+[{'amp': 1, 'R_sersic': 0.9300829651054816, 'n_sersic': 4.0, 'e1': 0.06326968212586907, 'e2': -0.1566464193500706, 'center_x': 3.3474097090317185, 'center_y': -3.285920498916602}, {'amp': 1, 'R_sersic': 0.9626094498395557, 'n_sersic': 0.5000011103370687, 'e1': 0.06326968212586907, 'e2': -0.1566464193500706, 'center_x': 3.3474097090317185, 'center_y': -3.285920498916602}] lens light result
+[{'ra_image': array([2.36949617, 3.97716876]), 'dec_image': array([-4.29779599, -3.01067771]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+40691.851866960526 time used for  PSO
+===================
+iteration of step 2 gave best reconstruction.
+log likelihood before: -10706.681289510121 and log likelihood after: -10438.101492934162
+Computing the PSO ...
+Converged after 552 iterations!
+Best fit found:  -2387.0489897113143 [0.7777888090107052, 1.3311950250163028e-06, 0.32937448474313835, 0.1405689883204184, 0.5005931243118816, -0.040972249551412925, 0.4999882773723975, 0.10284120918375335, 0.10000001878480518, -0.08720095666517136, -0.07338515284564706, -0.4242708660862124, 0.31688571234684143, 0.7395945209808316, 0.6280458161685512, 0.439998786452255, -0.923866778239623, 0.6781915581783546, -0.130846006180965]
+-1.3350385848497284 reduced X^2 of best position
+-2387.0489897113143 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.7777888090107052, 'gamma': 2.0, 'e1': -0.08720095666517136, 'e2': -0.07338515284564706, 'center_x': -0.4242708660862124, 'center_y': 0.31688571234684143}, {'gamma_ext': 1.3311950250163028e-06, 'psi_ext': 0.32937448474313835, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.1405689883204184, 'n_sersic': 0.5005931243118816, 'e1': -0.040972249551412925, 'e2': 0.4999882773723975, 'center_x': -0.30433220992386595, 'center_y': 0.3723086217398402}, {'amp': 1, 'n_max': -1, 'beta': 0.10284120918375335, 'center_x': -0.30433220992386595, 'center_y': 0.3723086217398402}] source result
+[{'amp': 1, 'R_sersic': 0.10000001878480518, 'n_sersic': 4.0, 'e1': -0.08720095666517136, 'e2': -0.07338515284564706, 'center_x': -0.4242708660862124, 'center_y': 0.31688571234684143}, {'amp': 1, 'R_sersic': 0.7395945209808316, 'n_sersic': 0.6280458161685512, 'e1': -0.08720095666517136, 'e2': -0.07338515284564706, 'center_x': -0.4242708660862124, 'center_y': 0.31688571234684143}] lens light result
+[{'ra_image': array([ 0.43999879, -0.92386678]), 'dec_image': array([ 0.67819156, -0.13084601]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+41617.56315469742 time used for  PSO
+===================
+Converged after 218 iterations!
+Best fit found:  -2433.695576584561 [0.4135643791063146, 3.632209651203836e-08, -0.13628547985051398, 0.4999998319127779, 2.1822444526830846, -0.182919591883473, -0.1398942438811186, 0.099392827110853, 0.3349781581515625, -0.00862999971944651, 0.02884533742118093, 1.4315070247988249, -1.3982847410165042, 0.11122483968986005, 7.9997964883066075, 1.2237056621204803, 1.7501116258170808, -1.6529677312565423, -1.0235327229609739]
+-1.37186898341858 reduced X^2 of best position
+-2433.695576584561 log likelihood
+3548 effective number of data points
+[{'theta_E': 0.4135643791063146, 'gamma': 2.0, 'e1': -0.00862999971944651, 'e2': 0.02884533742118093, 'center_x': 1.4315070247988249, 'center_y': -1.3982847410165042}, {'gamma_ext': 3.632209651203836e-08, 'psi_ext': -0.13628547985051398, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.4999998319127779, 'n_sersic': 2.1822444526830846, 'e1': -0.182919591883473, 'e2': -0.1398942438811186, 'center_x': 1.4835981236557396, 'center_y': -1.3354929698897928}, {'amp': 1, 'n_max': -1, 'beta': 0.099392827110853, 'center_x': 1.4835981236557396, 'center_y': -1.3354929698897928}] source result
+[{'amp': 1, 'R_sersic': 0.3349781581515625, 'n_sersic': 4.0, 'e1': -0.00862999971944651, 'e2': 0.02884533742118093, 'center_x': 1.4315070247988249, 'center_y': -1.3982847410165042}, {'amp': 1, 'R_sersic': 0.11122483968986005, 'n_sersic': 7.9997964883066075, 'e1': -0.00862999971944651, 'e2': 0.02884533742118093, 'center_x': 1.4315070247988249, 'center_y': -1.3982847410165042}] lens light result
+[{'ra_image': array([1.22370566, 1.75011163]), 'dec_image': array([-1.65296773, -1.02353272]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+12681.182705163956 time used for  PSO
+===================
+iteration of step 1 gave best reconstruction.
+log likelihood before: -2386.2062311602785 and log likelihood after: -2220.0237591408068
+Computing the PSO ...
+iteration of step 3 gave best reconstruction.
+log likelihood before: -2432.4242939206715 and log likelihood after: -2412.0864314838486
+Computing the PSO ...
+Converged after 486 iterations!
+Best fit found:  -4540.231728295021 [1.0820556911370038, 0.018453975274655796, 0.12659855817229904, 0.499989663354489, 0.5000431919247621, -0.011643291776123952, -0.023444971362059436, 0.10057985224851097, 0.8506545489369085, -0.06441094699350748, 0.06432552643955959, 4.500511424668243, -4.46503601780095, 0.47471676444903305, 0.5000211744563997, 4.897624095350305, 3.0972954029110493, -4.843050405452029, -3.5607917167139416]
+-1.1243763566852454 reduced X^2 of best position
+-4540.231728295021 log likelihood
+8076 effective number of data points
+[{'theta_E': 1.0820556911370038, 'gamma': 2.0, 'e1': -0.06441094699350748, 'e2': 0.06432552643955959, 'center_x': 4.500511424668243, 'center_y': -4.46503601780095}, {'gamma_ext': 0.018453975274655796, 'psi_ext': 0.12659855817229904, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.499989663354489, 'n_sersic': 0.5000431919247621, 'e1': -0.011643291776123952, 'e2': -0.023444971362059436, 'center_x': 4.003584669844468, 'center_y': -4.2216346798664866}, {'amp': 1, 'n_max': -1, 'beta': 0.10057985224851097, 'center_x': 4.003584669844468, 'center_y': -4.2216346798664866}] source result
+[{'amp': 1, 'R_sersic': 0.8506545489369085, 'n_sersic': 4.0, 'e1': -0.06441094699350748, 'e2': 0.06432552643955959, 'center_x': 4.500511424668243, 'center_y': -4.46503601780095}, {'amp': 1, 'R_sersic': 0.47471676444903305, 'n_sersic': 0.5000211744563997, 'e1': -0.06441094699350748, 'e2': 0.06432552643955959, 'center_x': 4.500511424668243, 'center_y': -4.46503601780095}] lens light result
+[{'ra_image': array([4.8976241, 3.0972954]), 'dec_image': array([-4.84305041, -3.56079172]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+44199.44654917717 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -4540.226200041452 and log likelihood after: -4540.226200041452
+Computing the PSO ...
+Converged after 283 iterations!
+Best fit found:  -2308.373499868698 [0.6510324946054613, 0.04031370388112963, 0.7090012654309295, 0.19146563553947074, 0.500003569785775, -0.3942753335974414, -0.395468350514836, 0.0998843848156147, 0.519528005564372, 0.1539997004834631, 0.07774223723745238, 2.0358480446632026, -1.9543339310229855, 0.1000024014178093, 7.999801708038764, 1.8572517225014393, 2.1292829656154706, -0.9460657259614241, -2.2513328173182643]
+-1.2910366330361847 reduced X^2 of best position
+-2308.373499868698 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6510324946054613, 'gamma': 2.0, 'e1': 0.1539997004834631, 'e2': 0.07774223723745238, 'center_x': 2.0358480446632026, 'center_y': -1.9543339310229855}, {'gamma_ext': 0.04031370388112963, 'psi_ext': 0.7090012654309295, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.19146563553947074, 'n_sersic': 0.500003569785775, 'e1': -0.3942753335974414, 'e2': -0.395468350514836, 'center_x': 2.0103548345956295, 'center_y': -1.696344015505679}, {'amp': 1, 'n_max': -1, 'beta': 0.0998843848156147, 'center_x': 2.0103548345956295, 'center_y': -1.696344015505679}] source result
+[{'amp': 1, 'R_sersic': 0.519528005564372, 'n_sersic': 4.0, 'e1': 0.1539997004834631, 'e2': 0.07774223723745238, 'center_x': 2.0358480446632026, 'center_y': -1.9543339310229855}, {'amp': 1, 'R_sersic': 0.1000024014178093, 'n_sersic': 7.999801708038764, 'e1': 0.1539997004834631, 'e2': 0.07774223723745238, 'center_x': 2.0358480446632026, 'center_y': -1.9543339310229855}] lens light result
+[{'ra_image': array([1.85725172, 2.12928297]), 'dec_image': array([-0.94606573, -2.25133282]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+19855.437717676163 time used for  PSO
+===================
+Converged after 622 iterations!
+Best fit found:  -2375.379906290464 [0.8326193101429119, 0.0481366171852312, -0.7300014207420342, 0.4999421118056104, 3.834175872763099, -0.499998690920925, 0.4999979588018064, 0.09836478174079312, 4.999980614805089, 0.09398355295397016, -0.07284944681235951, -1.677856352820654, 1.7421847818882141, 0.27729579309122876, 4.290218128855815, -2.70852426274036, -1.0946669369375412, 1.7095172239494136, 1.734537431122482]
+-1.3285122518403043 reduced X^2 of best position
+-2375.379906290464 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.8326193101429119, 'gamma': 2.0, 'e1': 0.09398355295397016, 'e2': -0.07284944681235951, 'center_x': -1.677856352820654, 'center_y': 1.7421847818882141}, {'gamma_ext': 0.0481366171852312, 'psi_ext': -0.7300014207420342, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.4999421118056104, 'n_sersic': 3.834175872763099, 'e1': -0.499998690920925, 'e2': 0.4999979588018064, 'center_x': -1.8092786070082294, 'center_y': 1.6605527714350572}, {'amp': 1, 'n_max': -1, 'beta': 0.09836478174079312, 'center_x': -1.8092786070082294, 'center_y': 1.6605527714350572}] source result
+[{'amp': 1, 'R_sersic': 4.999980614805089, 'n_sersic': 4.0, 'e1': 0.09398355295397016, 'e2': -0.07284944681235951, 'center_x': -1.677856352820654, 'center_y': 1.7421847818882141}, {'amp': 1, 'R_sersic': 0.27729579309122876, 'n_sersic': 4.290218128855815, 'e1': 0.09398355295397016, 'e2': -0.07284944681235951, 'center_x': -1.677856352820654, 'center_y': 1.7421847818882141}] lens light result
+[{'ra_image': array([-2.70852426, -1.09466694]), 'dec_image': array([1.70951722, 1.73453743]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+45734.80323624611 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2308.372094125738 and log likelihood after: -2308.372094125738
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2375.379616256448 and log likelihood after: -2375.379616256448
+Computing the PSO ...
+Converged after 520 iterations!
+Best fit found:  -2213.264379428664 [0.6102262939438448, 1.0170782121516982e-07, -0.4247831736337356, 0.4672806052303881, 0.9555518501790964, 0.07106813885161496, -0.13694491655802693, 0.09845510927951776, 0.10000332902005403, -0.02258973777359333, 0.003948473440270912, 2.5916830761739473, -2.604617072109758, 0.4843864917135202, 2.283998242804824, 2.3203327353106635, 3.09096012478388, -2.9928532616510255, -2.0545639258374258]
+-1.2378436126558525 reduced X^2 of best position
+-2213.264379428664 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6102262939438448, 'gamma': 2.0, 'e1': -0.02258973777359333, 'e2': 0.003948473440270912, 'center_x': 2.5916830761739473, 'center_y': -2.604617072109758}, {'gamma_ext': 1.0170782121516982e-07, 'psi_ext': -0.4247831736337356, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.4672806052303881, 'n_sersic': 0.9555518501790964, 'e1': 0.07106813885161496, 'e2': -0.13694491655802693, 'center_x': 2.6751131776985506, 'center_y': -2.499345845036287}, {'amp': 1, 'n_max': -1, 'beta': 0.09845510927951776, 'center_x': 2.6751131776985506, 'center_y': -2.499345845036287}] source result
+[{'amp': 1, 'R_sersic': 0.10000332902005403, 'n_sersic': 4.0, 'e1': -0.02258973777359333, 'e2': 0.003948473440270912, 'center_x': 2.5916830761739473, 'center_y': -2.604617072109758}, {'amp': 1, 'R_sersic': 0.4843864917135202, 'n_sersic': 2.283998242804824, 'e1': -0.02258973777359333, 'e2': 0.003948473440270912, 'center_x': 2.5916830761739473, 'center_y': -2.604617072109758}] lens light result
+[{'ra_image': array([2.32033274, 3.09096012]), 'dec_image': array([-2.99285326, -2.05456393]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+46564.408559560776 time used for  PSO
+===================
+Converged after 555 iterations!
+Best fit found:  -2796.097467952991 [0.8438913443834701, 0.027714652412033212, -0.13098802268210505, 0.47434473543378997, 2.2623651296049037, -0.2569758651799632, 0.4999972948340873, 0.10147030772695417, 0.6595407003278003, 0.2251983950212517, 0.01366705846360984, -1.1378672862936077, 1.243003260167983, 0.10000116270290968, 7.999548783210816, -0.84484829233551, -1.321994507951591, 1.6850204669227369, 0.07049830652214219]
+-1.1468816521546312 reduced X^2 of best position
+-2796.097467952991 log likelihood
+4876 effective number of data points
+[{'theta_E': 0.8438913443834701, 'gamma': 2.0, 'e1': 0.2251983950212517, 'e2': 0.01366705846360984, 'center_x': -1.1378672862936077, 'center_y': 1.243003260167983}, {'gamma_ext': 0.027714652412033212, 'psi_ext': -0.13098802268210505, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.47434473543378997, 'n_sersic': 2.2623651296049037, 'e1': -0.2569758651799632, 'e2': 0.4999972948340873, 'center_x': -1.1884269950066653, 'center_y': 0.9485865569381657}, {'amp': 1, 'n_max': -1, 'beta': 0.10147030772695417, 'center_x': -1.1884269950066653, 'center_y': 0.9485865569381657}] source result
+[{'amp': 1, 'R_sersic': 0.6595407003278003, 'n_sersic': 4.0, 'e1': 0.2251983950212517, 'e2': 0.01366705846360984, 'center_x': -1.1378672862936077, 'center_y': 1.243003260167983}, {'amp': 1, 'R_sersic': 0.10000116270290968, 'n_sersic': 7.999548783210816, 'e1': 0.2251983950212517, 'e2': 0.01366705846360984, 'center_x': -1.1378672862936077, 'center_y': 1.243003260167983}] lens light result
+[{'ra_image': array([-0.84484829, -1.32199451]), 'dec_image': array([1.68502047, 0.07049831]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+46674.910900354385 time used for  PSO
+===================
+iteration of step 1 gave best reconstruction.
+log likelihood before: -2213.2033151404485 and log likelihood after: -2150.2684080374233
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2796.0808567468493 and log likelihood after: -2796.0808567468493
+Computing the PSO ...
+Converged after 282 iterations!
+Best fit found:  -3675.346476707426 [0.6194137512896293, 0.15784463469469903, 0.25661942365892254, 0.4111961791874598, 0.5080245749879264, -0.30800273458602867, -0.053073652539188956, 0.0969789326465413, 0.10000022328031478, 0.30814174767687613, -0.28592534598759095, 1.3486451678903881, -1.3046303906132408, 0.6649718062357879, 2.265577338276796, 0.9778460897255608, 2.1177699534533, -1.3306450617110617, -0.6368996746438491]
+-1.1528690328442366 reduced X^2 of best position
+-3675.346476707426 log likelihood
+6376 effective number of data points
+[{'theta_E': 0.6194137512896293, 'gamma': 2.0, 'e1': 0.30814174767687613, 'e2': -0.28592534598759095, 'center_x': 1.3486451678903881, 'center_y': -1.3046303906132408}, {'gamma_ext': 0.15784463469469903, 'psi_ext': 0.25661942365892254, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.4111961791874598, 'n_sersic': 0.5080245749879264, 'e1': -0.30800273458602867, 'e2': -0.053073652539188956, 'center_x': 1.4725092870794987, 'center_y': -1.3985948627869158}, {'amp': 1, 'n_max': -1, 'beta': 0.0969789326465413, 'center_x': 1.4725092870794987, 'center_y': -1.3985948627869158}] source result
+[{'amp': 1, 'R_sersic': 0.10000022328031478, 'n_sersic': 4.0, 'e1': 0.30814174767687613, 'e2': -0.28592534598759095, 'center_x': 1.3486451678903881, 'center_y': -1.3046303906132408}, {'amp': 1, 'R_sersic': 0.6649718062357879, 'n_sersic': 2.265577338276796, 'e1': 0.30814174767687613, 'e2': -0.28592534598759095, 'center_x': 1.3486451678903881, 'center_y': -1.3046303906132408}] lens light result
+[{'ra_image': array([0.97784609, 2.11776995]), 'dec_image': array([-1.33064506, -0.63689967]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+27979.04121541977 time used for  PSO
+===================
+Converged after 534 iterations!
+Best fit found:  -5634.397117490255 [1.2030380636479854, 0.06216303545160775, -0.11805505986618524, 0.3147805261062626, 0.5000328307394719, -0.04329976075275028, -0.2595194407913967, 0.08978043469638475, 0.1000004775146111, -0.058428553008469976, -0.10451200508814751, -1.8248186321298312, 1.7972093985093882, 4.998485266084414, 7.991943046635327, -1.96236910339503, -0.9672581174007927, 2.1533840139696085, 0.14784678614732696]
+-1.129590440555384 reduced X^2 of best position
+-5634.397117490255 log likelihood
+9976 effective number of data points
+[{'theta_E': 1.2030380636479854, 'gamma': 2.0, 'e1': -0.058428553008469976, 'e2': -0.10451200508814751, 'center_x': -1.8248186321298312, 'center_y': 1.7972093985093882}, {'gamma_ext': 0.06216303545160775, 'psi_ext': -0.11805505986618524, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.3147805261062626, 'n_sersic': 0.5000328307394719, 'e1': -0.04329976075275028, 'e2': -0.2595194407913967, 'center_x': -1.427845144572795, 'center_y': 1.1680240056683973}, {'amp': 1, 'n_max': -1, 'beta': 0.08978043469638475, 'center_x': -1.427845144572795, 'center_y': 1.1680240056683973}] source result
+[{'amp': 1, 'R_sersic': 0.1000004775146111, 'n_sersic': 4.0, 'e1': -0.058428553008469976, 'e2': -0.10451200508814751, 'center_x': -1.8248186321298312, 'center_y': 1.7972093985093882}, {'amp': 1, 'R_sersic': 4.998485266084414, 'n_sersic': 7.991943046635327, 'e1': -0.058428553008469976, 'e2': -0.10451200508814751, 'center_x': -1.8248186321298312, 'center_y': 1.7972093985093882}] lens light result
+[{'ra_image': array([-1.9623691 , -0.96725812]), 'dec_image': array([2.15338401, 0.14784679]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+51149.455020427704 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3675.275924134914 and log likelihood after: -3675.275924134914
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -5634.395345992244 and log likelihood after: -5634.395345992244
+Computing the PSO ...
+Converged after 407 iterations!
+Best fit found:  -4001.7831178007277 [0.7986233903326091, 4.9245620449506853e-08, 0.08409398496896305, 0.22558011491230415, 1.5492953751253304, -0.1402364572048557, 0.11383937819394573, 0.09309407018541599, 1.365095808821739, -0.158967839257536, -0.009386093144783248, 0.10200216592131313, -0.02839096950737824, 0.10000358141884179, 7.999873132771822, 0.2252123252149668, -0.6180032340722255, -0.4021847629202664, 0.8667605270011174]
+-1.2633885139070964 reduced X^2 of best position
+-4001.7831178007277 log likelihood
+6335 effective number of data points
+[{'theta_E': 0.7986233903326091, 'gamma': 2.0, 'e1': -0.158967839257536, 'e2': -0.009386093144783248, 'center_x': 0.10200216592131313, 'center_y': -0.02839096950737824}, {'gamma_ext': 4.9245620449506853e-08, 'psi_ext': 0.08409398496896305, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.22558011491230415, 'n_sersic': 1.5492953751253304, 'e1': -0.1402364572048557, 'e2': 0.11383937819394573, 'center_x': -0.061087247082937696, 'center_y': 0.3052716172501374}, {'amp': 1, 'n_max': -1, 'beta': 0.09309407018541599, 'center_x': -0.061087247082937696, 'center_y': 0.3052716172501374}] source result
+[{'amp': 1, 'R_sersic': 1.365095808821739, 'n_sersic': 4.0, 'e1': -0.158967839257536, 'e2': -0.009386093144783248, 'center_x': 0.10200216592131313, 'center_y': -0.02839096950737824}, {'amp': 1, 'R_sersic': 0.10000358141884179, 'n_sersic': 7.999873132771822, 'e1': -0.158967839257536, 'e2': -0.009386093144783248, 'center_x': 0.10200216592131313, 'center_y': -0.02839096950737824}] lens light result
+[{'ra_image': array([ 0.22521233, -0.61800323]), 'dec_image': array([-0.40218476,  0.86676053]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+27876.57127737999 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3980.2281618633347 and log likelihood after: -3980.2281618633347
+Computing the PSO ...
+Converged after 588 iterations!
+Best fit found:  -1996.672109949566 [0.461225388822607, 0.17598819685316833, -0.01985586327685249, 0.20970687294487955, 1.065836804823598, 0.047216610646566064, 0.49991941738500134, 0.10139250879172385, 0.10009063841360925, 0.09804234305280099, -0.0323272305081662, -2.8967510216955175, 2.9656378596155553, 0.3331499408868899, 4.46205720361561, -2.8480698825872954, -2.9198528960773187, 2.4602579828011546, 3.2657836047278423]
+-1.1412815718488516 reduced X^2 of best position
+-1996.672109949566 log likelihood
+3499 effective number of data points
+[{'theta_E': 0.461225388822607, 'gamma': 2.0, 'e1': 0.09804234305280099, 'e2': -0.0323272305081662, 'center_x': -2.8967510216955175, 'center_y': 2.9656378596155553}, {'gamma_ext': 0.17598819685316833, 'psi_ext': -0.01985586327685249, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.20970687294487955, 'n_sersic': 1.065836804823598, 'e1': 0.047216610646566064, 'e2': 0.49991941738500134, 'center_x': -2.360834683717162, 'center_y': 3.34598298740276}, {'amp': 1, 'n_max': -1, 'beta': 0.10139250879172385, 'center_x': -2.360834683717162, 'center_y': 3.34598298740276}] source result
+[{'amp': 1, 'R_sersic': 0.10009063841360925, 'n_sersic': 4.0, 'e1': 0.09804234305280099, 'e2': -0.0323272305081662, 'center_x': -2.8967510216955175, 'center_y': 2.9656378596155553}, {'amp': 1, 'R_sersic': 0.3331499408868899, 'n_sersic': 4.46205720361561, 'e1': 0.09804234305280099, 'e2': -0.0323272305081662, 'center_x': -2.8967510216955175, 'center_y': 2.9656378596155553}] lens light result
+[{'ra_image': array([-2.84806988, -2.9198529 ]), 'dec_image': array([2.46025798, 3.2657836 ]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+53048.043887376785 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -1996.6685077352554 and log likelihood after: -1996.6685077352554
+Computing the PSO ...
+Converged after 573 iterations!
+Best fit found:  -1887.1168284885923 [0.653823614723328, 0.02537057124187716, -1.3462746603574016, 0.06668826673282084, 0.5000212437962793, 0.42968352865903725, 0.3110560724839018, 0.10025547574253152, 0.10001451714047448, 0.02448350243395401, -0.3366649663560561, 1.4943628909916613, -1.4442890742737544, 0.527715408712798, 2.2588910335763526, 2.04222332548991, 1.0242546454952288, -1.407706303624796, -2.159329400107467]
+-1.0554344678347831 reduced X^2 of best position
+-1887.1168284885923 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.653823614723328, 'gamma': 2.0, 'e1': 0.02448350243395401, 'e2': -0.3366649663560561, 'center_x': 1.4943628909916613, 'center_y': -1.4442890742737544}, {'gamma_ext': 0.02537057124187716, 'psi_ext': -1.3462746603574016, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.06668826673282084, 'n_sersic': 0.5000212437962793, 'e1': 0.42968352865903725, 'e2': 0.3110560724839018, 'center_x': 1.442062015012153, 'center_y': -1.5359584586487274}, {'amp': 1, 'n_max': -1, 'beta': 0.10025547574253152, 'center_x': 1.442062015012153, 'center_y': -1.5359584586487274}] source result
+[{'amp': 1, 'R_sersic': 0.10001451714047448, 'n_sersic': 4.0, 'e1': 0.02448350243395401, 'e2': -0.3366649663560561, 'center_x': 1.4943628909916613, 'center_y': -1.4442890742737544}, {'amp': 1, 'R_sersic': 0.527715408712798, 'n_sersic': 2.2588910335763526, 'e1': 0.02448350243395401, 'e2': -0.3366649663560561, 'center_x': 1.4943628909916613, 'center_y': -1.4442890742737544}] lens light result
+[{'ra_image': array([2.04222333, 1.02425465]), 'dec_image': array([-1.4077063, -2.1593294]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+53553.411021232605 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -1887.116778761213 and log likelihood after: -1887.116778761213
+Computing the PSO ...
+Converged after 672 iterations!
+Best fit found:  -3895.3525677010716 [0.714059622729502, 0.09076430375412747, -0.05197150985384323, 0.20526897259611973, 7.998877562248713, -0.49999518065495896, -0.012503348131406078, 0.09404675520113127, 0.10010739173125088, 0.2556856314961879, 0.005059587880351275, 3.6190904970593083, -3.638102968582003, 4.998394651933753, 0.5000020089616241, 2.702158651616364, 4.097183006897336, -3.4986124649868384, -3.6320839495784614]
+-1.221879726380512 reduced X^2 of best position
+-3895.3525677010716 log likelihood
+6376 effective number of data points
+[{'theta_E': 0.714059622729502, 'gamma': 2.0, 'e1': 0.2556856314961879, 'e2': 0.005059587880351275, 'center_x': 3.6190904970593083, 'center_y': -3.638102968582003}, {'gamma_ext': 0.09076430375412747, 'psi_ext': -0.05197150985384323, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.20526897259611973, 'n_sersic': 7.998877562248713, 'e1': -0.49999518065495896, 'e2': -0.012503348131406078, 'center_x': 3.0540169739638516, 'center_y': -3.9302028271735576}, {'amp': 1, 'n_max': -1, 'beta': 0.09404675520113127, 'center_x': 3.0540169739638516, 'center_y': -3.9302028271735576}] source result
+[{'amp': 1, 'R_sersic': 0.10010739173125088, 'n_sersic': 4.0, 'e1': 0.2556856314961879, 'e2': 0.005059587880351275, 'center_x': 3.6190904970593083, 'center_y': -3.638102968582003}, {'amp': 1, 'R_sersic': 4.998394651933753, 'n_sersic': 0.5000020089616241, 'e1': 0.2556856314961879, 'e2': 0.005059587880351275, 'center_x': 3.6190904970593083, 'center_y': -3.638102968582003}] lens light result
+[{'ra_image': array([2.70215865, 4.09718301]), 'dec_image': array([-3.49861246, -3.63208395]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+54230.45658135414 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3895.3514381474306 and log likelihood after: -3895.3514381474306
+Computing the PSO ...
+Converged after 269 iterations!
+Best fit found:  -6728.178042846311 [1.0798338600616488, 1.4481243713357017e-08, -0.1285874199320723, 0.23431893558611674, 0.5000046221067367, 0.10390354959310752, -0.16939432935651058, 0.099197883213256, 0.1000023930315053, 0.029307604089414914, 0.02354057987989378, -4.041214046955777, 3.9548663258608725, 0.8284448918995378, 4.0979110865057224, -3.4912110502845497, -5.245898782305995, 3.6215149169482097, 4.8931001963049825]
+-2.1104699005164087 reduced X^2 of best position
+-6728.178042846311 log likelihood
+6376 effective number of data points
+[{'theta_E': 1.0798338600616488, 'gamma': 2.0, 'e1': 0.029307604089414914, 'e2': 0.02354057987989378, 'center_x': -4.041214046955777, 'center_y': 3.9548663258608725}, {'gamma_ext': 1.4481243713357017e-08, 'psi_ext': -0.1285874199320723, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.23431893558611674, 'n_sersic': 0.5000046221067367, 'e1': 0.10390354959310752, 'e2': -0.16939432935651058, 'center_x': -4.403856946233976, 'center_y': 4.206060418022342}, {'amp': 1, 'n_max': -1, 'beta': 0.099197883213256, 'center_x': -4.403856946233976, 'center_y': 4.206060418022342}] source result
+[{'amp': 1, 'R_sersic': 0.1000023930315053, 'n_sersic': 4.0, 'e1': 0.029307604089414914, 'e2': 0.02354057987989378, 'center_x': -4.041214046955777, 'center_y': 3.9548663258608725}, {'amp': 1, 'R_sersic': 0.8284448918995378, 'n_sersic': 4.0979110865057224, 'e1': 0.029307604089414914, 'e2': 0.02354057987989378, 'center_x': -4.041214046955777, 'center_y': 3.9548663258608725}] lens light result
+[{'ra_image': array([-3.49121105, -5.24589878]), 'dec_image': array([3.62151492, 4.8931002 ]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+17655.586244106293 time used for  PSO
+===================
+Converged after 270 iterations!
+Best fit found:  -1957.7894371485038 [0.6776260032256634, 0.08172844607832368, -0.03425381707331459, 0.197605856860956, 0.5000338823717478, -0.40103320926073865, -0.35045125633288854, 0.10019939964876692, 1.4712369818684758, 0.08294997340984397, -0.08457276593341766, -1.3899888110138905, 1.4023631801927405, 0.10001040140412461, 7.986974122219781, -0.5231220042653919, -1.7774618011923142, 1.8663343464224615, 1.2001771264470955]
+-1.0949605353179552 reduced X^2 of best position
+-1957.7894371485038 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6776260032256634, 'gamma': 2.0, 'e1': 0.08294997340984397, 'e2': -0.08457276593341766, 'center_x': -1.3899888110138905, 'center_y': 1.4023631801927405}, {'gamma_ext': 0.08172844607832368, 'psi_ext': -0.03425381707331459, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.197605856860956, 'n_sersic': 0.5000338823717478, 'e1': -0.40103320926073865, 'e2': -0.35045125633288854, 'center_x': -1.0463213549396018, 'center_y': 1.6488066603629963}, {'amp': 1, 'n_max': -1, 'beta': 0.10019939964876692, 'center_x': -1.0463213549396018, 'center_y': 1.6488066603629963}] source result
+[{'amp': 1, 'R_sersic': 1.4712369818684758, 'n_sersic': 4.0, 'e1': 0.08294997340984397, 'e2': -0.08457276593341766, 'center_x': -1.3899888110138905, 'center_y': 1.4023631801927405}, {'amp': 1, 'R_sersic': 0.10001040140412461, 'n_sersic': 7.986974122219781, 'e1': 0.08294997340984397, 'e2': -0.08457276593341766, 'center_x': -1.3899888110138905, 'center_y': 1.4023631801927405}] lens light result
+[{'ra_image': array([-0.523122 , -1.7774618]), 'dec_image': array([1.86633435, 1.20017713]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+16576.63780927658 time used for  PSO
+===================
+Converged after 185 iterations!
+Best fit found:  -2307.472406716679 [0.6585960433739506, 0.04760963738420348, 0.5905356377270106, 0.191358076659102, 0.5000042289627403, -0.4080576848183123, -0.3959751630907871, 0.09987834137974423, 0.5197027264659934, 0.1572976111595482, 0.07705310202193823, 2.035846965632511, -1.9543328473305297, 0.10000207504435275, 7.999476449614637, 1.8572708996309844, 2.1291683517299433, -0.9461040553819606, -2.2513093416235703]
+-1.2905326659489256 reduced X^2 of best position
+-2307.472406716679 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6585960433739506, 'gamma': 2.0, 'e1': 0.1572976111595482, 'e2': 0.07705310202193823, 'center_x': 2.035846965632511, 'center_y': -1.9543328473305297}, {'gamma_ext': 0.04760963738420348, 'psi_ext': 0.5905356377270106, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.191358076659102, 'n_sersic': 0.5000042289627403, 'e1': -0.4080576848183123, 'e2': -0.3959751630907871, 'center_x': 1.992967398407885, 'center_y': -1.723869741306803}, {'amp': 1, 'n_max': -1, 'beta': 0.09987834137974423, 'center_x': 1.992967398407885, 'center_y': -1.723869741306803}] source result
+[{'amp': 1, 'R_sersic': 0.5197027264659934, 'n_sersic': 4.0, 'e1': 0.1572976111595482, 'e2': 0.07705310202193823, 'center_x': 2.035846965632511, 'center_y': -1.9543328473305297}, {'amp': 1, 'R_sersic': 0.10000207504435275, 'n_sersic': 7.999476449614637, 'e1': 0.1572976111595482, 'e2': 0.07705310202193823, 'center_x': 2.035846965632511, 'center_y': -1.9543328473305297}] lens light result
+[{'ra_image': array([1.8572709 , 2.12916835]), 'dec_image': array([-0.94610406, -2.25130934]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+10126.92362833023 time used for  PSO
+===================
+iteration of step 2 gave best reconstruction.
+log likelihood before: -6725.772468698798 and log likelihood after: -6719.863766265509
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -1957.7889000137438 and log likelihood after: -1957.7889000137438
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2307.46640503613 and log likelihood after: -2307.46640503613
+Computing the PSO ...
+Converged after 155 iterations!
+Best fit found:  -4001.594963558601 [0.7986234462704308, 5.1401722267365035e-09, 0.08443173919362915, 0.22565737717368434, 1.5561703811075582, -0.14021191231129176, 0.11398874643448803, 0.09309767581371964, 1.365206728084971, -0.159475103431795, -0.008876096579404653, 0.1019785214051035, -0.028369695736071333, 0.10000175991967206, 7.99998427124363, 0.22456587170600686, -0.6179857762880179, -0.40224480578756266, 0.8668029385405054]
+-1.2633291124099768 reduced X^2 of best position
+-4001.594963558601 log likelihood
+6335 effective number of data points
+[{'theta_E': 0.7986234462704308, 'gamma': 2.0, 'e1': -0.159475103431795, 'e2': -0.008876096579404653, 'center_x': 0.1019785214051035, 'center_y': -0.028369695736071333}, {'gamma_ext': 5.1401722267365035e-09, 'psi_ext': 0.08443173919362915, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.22565737717368434, 'n_sersic': 1.5561703811075582, 'e1': -0.14021191231129176, 'e2': 0.11398874643448803, 'center_x': -0.060783534751790394, 'center_y': 0.30544809035216547}, {'amp': 1, 'n_max': -1, 'beta': 0.09309767581371964, 'center_x': -0.060783534751790394, 'center_y': 0.30544809035216547}] source result
+[{'amp': 1, 'R_sersic': 1.365206728084971, 'n_sersic': 4.0, 'e1': -0.159475103431795, 'e2': -0.008876096579404653, 'center_x': 0.1019785214051035, 'center_y': -0.028369695736071333}, {'amp': 1, 'R_sersic': 0.10000175991967206, 'n_sersic': 7.99998427124363, 'e1': -0.159475103431795, 'e2': -0.008876096579404653, 'center_x': 0.1019785214051035, 'center_y': -0.028369695736071333}] lens light result
+[{'ra_image': array([ 0.22456587, -0.61798578]), 'dec_image': array([-0.40224481,  0.86680294]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+4090.1001999378204 time used for  PSO
+===================
+Converged after 694 iterations!
+Best fit found:  -3084.537728348142 [0.6365053062655084, 0.10134073785397725, 0.11726020081747157, 0.4997756369019316, 7.999732298874712, 0.021150523292098888, -0.22738749735441166, 0.10402918902497733, 0.6864540478784366, 0.14940143704074904, 0.2159869875235467, -1.8129229455244626, 1.8447250903898673, 0.10000063159508026, 7.999945726605686, -2.1058929106547524, -1.0544246923570353, 2.0462301795566566, 1.2386143582747127]
+-1.265191849199402 reduced X^2 of best position
+-3084.537728348142 log likelihood
+4876 effective number of data points
+[{'theta_E': 0.6365053062655084, 'gamma': 2.0, 'e1': 0.14940143704074904, 'e2': 0.2159869875235467, 'center_x': -1.8129229455244626, 'center_y': 1.8447250903898673}, {'gamma_ext': 0.10134073785397725, 'psi_ext': 0.11726020081747157, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.4997756369019316, 'n_sersic': 7.999732298874712, 'e1': 0.021150523292098888, 'e2': -0.22738749735441166, 'center_x': -1.4519839777430714, 'center_y': 1.856488197524834}, {'amp': 1, 'n_max': -1, 'beta': 0.10402918902497733, 'center_x': -1.4519839777430714, 'center_y': 1.856488197524834}] source result
+[{'amp': 1, 'R_sersic': 0.6864540478784366, 'n_sersic': 4.0, 'e1': 0.14940143704074904, 'e2': 0.2159869875235467, 'center_x': -1.8129229455244626, 'center_y': 1.8447250903898673}, {'amp': 1, 'R_sersic': 0.10000063159508026, 'n_sersic': 7.999945726605686, 'e1': 0.14940143704074904, 'e2': 0.2159869875235467, 'center_x': -1.8129229455244626, 'center_y': 1.8447250903898673}] lens light result
+[{'ra_image': array([-2.10589291, -1.05442469]), 'dec_image': array([2.04623018, 1.23861436]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+57036.870349407196 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3980.616256404954 and log likelihood after: -3980.616256404954
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3083.8344269451627 and log likelihood after: -3083.8344269451627
+Computing the PSO ...
+Converged after 97 iterations!
+Best fit found:  -3675.3383472909936 [0.6193391541489388, 0.15787990673633073, 0.2570352370710975, 0.41126460712822316, 0.5076848963637483, -0.3083838356284736, -0.053114848920887234, 0.09697750637395765, 0.100000381250726, 0.3080150496083654, -0.2858191930544794, 1.3486411006906924, -1.3046075268782664, 0.6651091676118751, 2.2657579523471902, 0.9778429444190921, 2.1178101646147622, -1.3306457971673, -0.6368612740344822]
+-1.152866482839082 reduced X^2 of best position
+-3675.3383472909936 log likelihood
+6376 effective number of data points
+[{'theta_E': 0.6193391541489388, 'gamma': 2.0, 'e1': 0.3080150496083654, 'e2': -0.2858191930544794, 'center_x': 1.3486411006906924, 'center_y': -1.3046075268782664}, {'gamma_ext': 0.15787990673633073, 'psi_ext': 0.2570352370710975, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.41126460712822316, 'n_sersic': 0.5076848963637483, 'e1': -0.3083838356284736, 'e2': -0.053114848920887234, 'center_x': 1.4727026857488552, 'center_y': -1.3987191637493859}, {'amp': 1, 'n_max': -1, 'beta': 0.09697750637395765, 'center_x': 1.4727026857488552, 'center_y': -1.3987191637493859}] source result
+[{'amp': 1, 'R_sersic': 0.100000381250726, 'n_sersic': 4.0, 'e1': 0.3080150496083654, 'e2': -0.2858191930544794, 'center_x': 1.3486411006906924, 'center_y': -1.3046075268782664}, {'amp': 1, 'R_sersic': 0.6651091676118751, 'n_sersic': 2.2657579523471902, 'e1': 0.3080150496083654, 'e2': -0.2858191930544794, 'center_x': 1.3486411006906924, 'center_y': -1.3046075268782664}] lens light result
+[{'ra_image': array([0.97784294, 2.11781016]), 'dec_image': array([-1.3306458 , -0.63686127]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+6223.917618274689 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3675.270787956719 and log likelihood after: -3675.270787956719
+Computing the PSO ...
+Converged after 711 iterations!
+Best fit found:  -1911.8239140329435 [0.5427164186811451, 0.13200205652951538, 0.9155872758547928, 0.21695341569520832, 7.999978182306237, 0.499994009124463, 0.46686910725097897, 0.09551831692119564, 0.10000059393444394, -0.10401503383920634, 0.18973193055768195, 0.7515603720990346, -0.6987481469225322, 1.8214450920279774, 6.891204523160174, 0.32065284114839365, 0.8846076944114423, -0.11154612478335948, -0.9521248091453869]
+-1.0692527483405725 reduced X^2 of best position
+-1911.8239140329435 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.5427164186811451, 'gamma': 2.0, 'e1': -0.10401503383920634, 'e2': 0.18973193055768195, 'center_x': 0.7515603720990346, 'center_y': -0.6987481469225322}, {'gamma_ext': 0.13200205652951538, 'psi_ext': 0.9155872758547928, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.21695341569520832, 'n_sersic': 7.999978182306237, 'e1': 0.499994009124463, 'e2': 0.46686910725097897, 'center_x': 0.7204574629639808, 'center_y': -0.5722179334602986}, {'amp': 1, 'n_max': -1, 'beta': 0.09551831692119564, 'center_x': 0.7204574629639808, 'center_y': -0.5722179334602986}] source result
+[{'amp': 1, 'R_sersic': 0.10000059393444394, 'n_sersic': 4.0, 'e1': -0.10401503383920634, 'e2': 0.18973193055768195, 'center_x': 0.7515603720990346, 'center_y': -0.6987481469225322}, {'amp': 1, 'R_sersic': 1.8214450920279774, 'n_sersic': 6.891204523160174, 'e1': -0.10401503383920634, 'e2': 0.18973193055768195, 'center_x': 0.7515603720990346, 'center_y': -0.6987481469225322}] lens light result
+[{'ra_image': array([0.32065284, 0.88460769]), 'dec_image': array([-0.11154612, -0.95212481]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+58424.84400129318 time used for  PSO
+===================
+Converged after 635 iterations!
+Best fit found:  -3662.4796694442857 [0.7073716588500653, 0.07459146457797895, 0.08169398234043848, 0.19699690381671753, 0.5004263548104725, 0.4999862423086287, 0.017691531376925126, 0.09182341697327424, 0.10001482450866704, -0.06553263284324293, 0.2443113484805556, -1.5582773911458385, 1.6556865076764808, 0.4489499845561747, 0.6871927936697192, -2.5903264528019325, -1.132463076897628, 2.083229199847916, 1.5284798825241503]
+-1.1488330205283206 reduced X^2 of best position
+-3662.4796694442857 log likelihood
+6376 effective number of data points
+[{'theta_E': 0.7073716588500653, 'gamma': 2.0, 'e1': -0.06553263284324293, 'e2': 0.2443113484805556, 'center_x': -1.5582773911458385, 'center_y': 1.6556865076764808}, {'gamma_ext': 0.07459146457797895, 'psi_ext': 0.08169398234043848, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.19699690381671753, 'n_sersic': 0.5004263548104725, 'e1': 0.4999862423086287, 'e2': 0.017691531376925126, 'center_x': -1.7559747003268842, 'center_y': 1.934142796609486}, {'amp': 1, 'n_max': -1, 'beta': 0.09182341697327424, 'center_x': -1.7559747003268842, 'center_y': 1.934142796609486}] source result
+[{'amp': 1, 'R_sersic': 0.10001482450866704, 'n_sersic': 4.0, 'e1': -0.06553263284324293, 'e2': 0.2443113484805556, 'center_x': -1.5582773911458385, 'center_y': 1.6556865076764808}, {'amp': 1, 'R_sersic': 0.4489499845561747, 'n_sersic': 0.6871927936697192, 'e1': -0.06553263284324293, 'e2': 0.2443113484805556, 'center_x': -1.5582773911458385, 'center_y': 1.6556865076764808}] lens light result
+[{'ra_image': array([-2.59032645, -1.13246308]), 'dec_image': array([2.0832292 , 1.52847988]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+58885.7690513134 time used for  PSO
+===================
+iteration of step 9 gave best reconstruction.
+log likelihood before: -1911.8239075056536 and log likelihood after: -1879.4138342693245
+Computing the PSO ...
+iteration of step 1 gave best reconstruction.
+log likelihood before: -3662.4789391532877 and log likelihood after: -3648.715597844407
+Computing the PSO ...
+Converged after 668 iterations!
+Best fit found:  -881.4754491494484 [0.32788888857621484, 0.13035239165394336, 0.17641510838939106, 0.14394987221940647, 0.5004275275188491, 0.06814413428328636, -0.033947420795427646, 0.10224044786554069, 0.10000010932077599, 0.3547716263098242, 0.10418894688478958, -2.608253871725439, 2.6869305062501354, 0.9808516786735616, 2.0122138935056455, -2.649893094682086, -2.560615859704938, 2.221231458766273, 2.842724963897334]
+-1.003386965451848 reduced X^2 of best position
+-881.4754491494484 log likelihood
+1757 effective number of data points
+[{'theta_E': 0.32788888857621484, 'gamma': 2.0, 'e1': 0.3547716263098242, 'e2': 0.10418894688478958, 'center_x': -2.608253871725439, 'center_y': 2.6869305062501354}, {'gamma_ext': 0.13035239165394336, 'psi_ext': 0.17641510838939106, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.14394987221940647, 'n_sersic': 0.5004275275188491, 'e1': 0.06814413428328636, 'e2': -0.033947420795427646, 'center_x': -2.424305777635889, 'center_y': 2.963698035869463}, {'amp': 1, 'n_max': -1, 'beta': 0.10224044786554069, 'center_x': -2.424305777635889, 'center_y': 2.963698035869463}] source result
+[{'amp': 1, 'R_sersic': 0.10000010932077599, 'n_sersic': 4.0, 'e1': 0.3547716263098242, 'e2': 0.10418894688478958, 'center_x': -2.608253871725439, 'center_y': 2.6869305062501354}, {'amp': 1, 'R_sersic': 0.9808516786735616, 'n_sersic': 2.0122138935056455, 'e1': 0.3547716263098242, 'e2': 0.10418894688478958, 'center_x': -2.608253871725439, 'center_y': 2.6869305062501354}] lens light result
+[{'ra_image': array([-2.64989309, -2.56061586]), 'dec_image': array([2.22123146, 2.84272496]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+59762.40168595314 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -881.4752325897966 and log likelihood after: -881.4752325897966
+Computing the PSO ...
+Converged after 544 iterations!
+Best fit found:  -4356.08064450136 [1.0112686023032482, 0.1883324276319051, 0.09792001306802542, 0.1216922279856904, 0.5000113943758178, -0.41180331518316937, -0.11359289302224683, 0.1014407022877203, 0.9913990025293439, 0.2123422348648169, 0.13381955320113287, 4.21278501135421, -4.278154436752004, 0.3770558010580637, 0.8943659570192664, 4.733759282851162, 4.2429504324743865, -5.358180085082305, -3.6428010431833693]
+-1.0787718287521944 reduced X^2 of best position
+-4356.08064450136 log likelihood
+8076 effective number of data points
+[{'theta_E': 1.0112686023032482, 'gamma': 2.0, 'e1': 0.2123422348648169, 'e2': 0.13381955320113287, 'center_x': 4.21278501135421, 'center_y': -4.278154436752004}, {'gamma_ext': 0.1883324276319051, 'psi_ext': 0.09792001306802542, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.1216922279856904, 'n_sersic': 0.5000113943758178, 'e1': -0.41180331518316937, 'e2': -0.11359289302224683, 'center_x': 3.633925903271087, 'center_y': -5.5349108802219975}, {'amp': 1, 'n_max': -1, 'beta': 0.1014407022877203, 'center_x': 3.633925903271087, 'center_y': -5.5349108802219975}] source result
+[{'amp': 1, 'R_sersic': 0.9913990025293439, 'n_sersic': 4.0, 'e1': 0.2123422348648169, 'e2': 0.13381955320113287, 'center_x': 4.21278501135421, 'center_y': -4.278154436752004}, {'amp': 1, 'R_sersic': 0.3770558010580637, 'n_sersic': 0.8943659570192664, 'e1': 0.2123422348648169, 'e2': 0.13381955320113287, 'center_x': 4.21278501135421, 'center_y': -4.278154436752004}] lens light result
+[{'ra_image': array([4.73375928, 4.24295043]), 'dec_image': array([-5.35818009, -3.64280104]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+60284.17518591881 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -4356.0367618666605 and log likelihood after: -4356.0367618666605
+Computing the PSO ...
+Converged after 102 iterations!
+Best fit found:  -1957.7305214035473 [0.6777811899688636, 0.08017818297897887, -0.03423407336088653, 0.1977312021018571, 0.5000202179722184, -0.40077812570119564, -0.3510182766025494, 0.10017223450533734, 1.4722850871863005, 0.08048302463352432, -0.08462113533664138, -1.3898836537674322, 1.402332925997943, 0.1000018191649216, 7.985602906026093, -0.523086469051873, -1.7774357850562383, 1.8663276271146687, 1.200232146885776]
+-1.0949275846775992 reduced X^2 of best position
+-1957.7305214035473 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6777811899688636, 'gamma': 2.0, 'e1': 0.08048302463352432, 'e2': -0.08462113533664138, 'center_x': -1.3898836537674322, 'center_y': 1.402332925997943}, {'gamma_ext': 0.08017818297897887, 'psi_ext': -0.03423407336088653, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.1977312021018571, 'n_sersic': 0.5000202179722184, 'e1': -0.40077812570119564, 'e2': -0.3510182766025494, 'center_x': -1.048193256397612, 'center_y': 1.646499714534614}, {'amp': 1, 'n_max': -1, 'beta': 0.10017223450533734, 'center_x': -1.048193256397612, 'center_y': 1.646499714534614}] source result
+[{'amp': 1, 'R_sersic': 1.4722850871863005, 'n_sersic': 4.0, 'e1': 0.08048302463352432, 'e2': -0.08462113533664138, 'center_x': -1.3898836537674322, 'center_y': 1.402332925997943}, {'amp': 1, 'R_sersic': 0.1000018191649216, 'n_sersic': 7.985602906026093, 'e1': 0.08048302463352432, 'e2': -0.08462113533664138, 'center_x': -1.3898836537674322, 'center_y': 1.402332925997943}] lens light result
+[{'ra_image': array([-0.52308647, -1.77743579]), 'dec_image': array([1.86632763, 1.20023215]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+4651.295538902283 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -1957.7291586938131 and log likelihood after: -1957.7291586938131
+Computing the PSO ...
+Converged after 202 iterations!
+Best fit found:  -4001.5940950443655 [0.7986234575468132, 5.558705863030181e-11, 0.08443436967811319, 0.22565752963792834, 1.5562676869342416, -0.14021202322979912, 0.11398738937676088, 0.09309769046542606, 1.3652095603188472, -0.1594741844024183, -0.008864427098052867, 0.10198105303432208, -0.02836983594916237, 0.10000001535703892, 7.999999752801725, 0.224556360801985, -0.6179668841971343, -0.40225571023100876, 0.8668180686085208]
+-1.26332883821448 reduced X^2 of best position
+-4001.5940950443655 log likelihood
+6335 effective number of data points
+[{'theta_E': 0.7986234575468132, 'gamma': 2.0, 'e1': -0.1594741844024183, 'e2': -0.008864427098052867, 'center_x': 0.10198105303432208, 'center_y': -0.02836983594916237}, {'gamma_ext': 5.558705863030181e-11, 'psi_ext': 0.08443436967811319, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.22565752963792834, 'n_sersic': 1.5562676869342416, 'e1': -0.14021202322979912, 'e2': 0.11398738937676088, 'center_x': -0.06077035803893449, 'center_y': 0.3054497163152531}, {'amp': 1, 'n_max': -1, 'beta': 0.09309769046542606, 'center_x': -0.06077035803893449, 'center_y': 0.3054497163152531}] source result
+[{'amp': 1, 'R_sersic': 1.3652095603188472, 'n_sersic': 4.0, 'e1': -0.1594741844024183, 'e2': -0.008864427098052867, 'center_x': 0.10198105303432208, 'center_y': -0.02836983594916237}, {'amp': 1, 'R_sersic': 0.10000001535703892, 'n_sersic': 7.999999752801725, 'e1': -0.1594741844024183, 'e2': -0.008864427098052867, 'center_x': 0.10198105303432208, 'center_y': -0.02836983594916237}] lens light result
+[{'ra_image': array([ 0.22455636, -0.61796688]), 'dec_image': array([-0.40225571,  0.86681807]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+4026.203595638275 time used for  PSO
+===================
+Converged after 127 iterations!
+Best fit found:  -1886.9577098496934 [0.6539259705741738, 0.025540185615891782, -1.3462432756703608, 0.05425992006830535, 0.5000788828449335, 0.42962297933984467, 0.3111950535352273, 0.10024743087497037, 0.10000425804477618, 0.024414092869686158, -0.33616224790392424, 1.494363061786465, -1.4442893493185913, 0.5277655692855638, 2.2640149485832706, 2.0422535524653616, 1.024281249917954, -1.4079113086149835, -2.1592654223542915]
+-1.0553454753074347 reduced X^2 of best position
+-1886.9577098496934 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6539259705741738, 'gamma': 2.0, 'e1': 0.024414092869686158, 'e2': -0.33616224790392424, 'center_x': 1.494363061786465, 'center_y': -1.4442893493185913}, {'gamma_ext': 0.025540185615891782, 'psi_ext': -1.3462432756703608, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.05425992006830535, 'n_sersic': 0.5000788828449335, 'e1': 0.42962297933984467, 'e2': 0.3111950535352273, 'center_x': 1.4421115263481232, 'center_y': -1.5354113338381872}, {'amp': 1, 'n_max': -1, 'beta': 0.10024743087497037, 'center_x': 1.4421115263481232, 'center_y': -1.5354113338381872}] source result
+[{'amp': 1, 'R_sersic': 0.10000425804477618, 'n_sersic': 4.0, 'e1': 0.024414092869686158, 'e2': -0.33616224790392424, 'center_x': 1.494363061786465, 'center_y': -1.4442893493185913}, {'amp': 1, 'R_sersic': 0.5277655692855638, 'n_sersic': 2.2640149485832706, 'e1': 0.024414092869686158, 'e2': -0.33616224790392424, 'center_x': 1.494363061786465, 'center_y': -1.4442893493185913}] lens light result
+[{'ra_image': array([2.04225355, 1.02428125]), 'dec_image': array([-1.40791131, -2.15926542]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+7749.630241632462 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3980.6267018833205 and log likelihood after: -3980.6267018833205
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -1886.9574929069581 and log likelihood after: -1886.9574929069581
+Computing the PSO ...
+Converged after 295 iterations!
+Best fit found:  -10423.938170461755 [1.0078747068555007, 1.82345747480833e-08, 0.06483434556708606, 0.4559118619319985, 1.039522892552187, 0.06370768638828152, 0.34322541392498646, 0.09921341260552001, 0.9840732754224701, 0.06325045308952873, -0.15721203323551466, 3.3510290076236267, -3.2862801546952904, 0.9254987165245315, 0.5000107914772374, 2.3706208739261054, 3.976044656780873, -4.297784137331402, -3.0119875256931947]
+-2.089803161680384 reduced X^2 of best position
+-10423.938170461755 log likelihood
+9976 effective number of data points
+[{'theta_E': 1.0078747068555007, 'gamma': 2.0, 'e1': 0.06325045308952873, 'e2': -0.15721203323551466, 'center_x': 3.3510290076236267, 'center_y': -3.2862801546952904}, {'gamma_ext': 1.82345747480833e-08, 'psi_ext': 0.06483434556708606, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.4559118619319985, 'n_sersic': 1.039522892552187, 'e1': 0.06370768638828152, 'e2': 0.34322541392498646, 'center_x': 3.0768728932348397, 'center_y': -3.51540712267903}, {'amp': 1, 'n_max': -1, 'beta': 0.09921341260552001, 'center_x': 3.0768728932348397, 'center_y': -3.51540712267903}] source result
+[{'amp': 1, 'R_sersic': 0.9840732754224701, 'n_sersic': 4.0, 'e1': 0.06325045308952873, 'e2': -0.15721203323551466, 'center_x': 3.3510290076236267, 'center_y': -3.2862801546952904}, {'amp': 1, 'R_sersic': 0.9254987165245315, 'n_sersic': 0.5000107914772374, 'e1': 0.06325045308952873, 'e2': -0.15721203323551466, 'center_x': 3.3510290076236267, 'center_y': -3.2862801546952904}] lens light result
+[{'ra_image': array([2.37062087, 3.97604466]), 'dec_image': array([-4.29778414, -3.01198753]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+20934.294234752655 time used for  PSO
+===================
+Converged after 641 iterations!
+Best fit found:  -4843.713189606421 [0.817535718683698, 0.00268660668746417, -0.1613212404778329, 0.2223409956360553, 0.9389367684931993, -0.49999460633435155, 0.32600274052043576, 0.0979760486578369, 0.7625372306540444, 0.14795395463249805, 0.27044248208606125, 3.3923769845536356, -3.3972363007266635, 1.7700831253532183, 7.999928404102215, 3.1369402462379816, 4.071424921697649, -3.016036757750505, -4.498522981634642]
+-1.519357964117447 reduced X^2 of best position
+-4843.713189606421 log likelihood
+6376 effective number of data points
+[{'theta_E': 0.817535718683698, 'gamma': 2.0, 'e1': 0.14795395463249805, 'e2': 0.27044248208606125, 'center_x': 3.3923769845536356, 'center_y': -3.3972363007266635}, {'gamma_ext': 0.00268660668746417, 'psi_ext': -0.1613212404778329, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.2223409956360553, 'n_sersic': 0.9389367684931993, 'e1': -0.49999460633435155, 'e2': 0.32600274052043576, 'center_x': 3.6012617038805637, 'center_y': -3.7576981153134357}, {'amp': 1, 'n_max': -1, 'beta': 0.0979760486578369, 'center_x': 3.6012617038805637, 'center_y': -3.7576981153134357}] source result
+[{'amp': 1, 'R_sersic': 0.7625372306540444, 'n_sersic': 4.0, 'e1': 0.14795395463249805, 'e2': 0.27044248208606125, 'center_x': 3.3923769845536356, 'center_y': -3.3972363007266635}, {'amp': 1, 'R_sersic': 1.7700831253532183, 'n_sersic': 7.999928404102215, 'e1': 0.14795395463249805, 'e2': 0.27044248208606125, 'center_x': 3.3923769845536356, 'center_y': -3.3972363007266635}] lens light result
+[{'ra_image': array([3.13694025, 4.07142492]), 'dec_image': array([-3.01603676, -4.49852298]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+62782.94534444809 time used for  PSO
+===================
+Converged after 180 iterations!
+Best fit found:  -2307.3607130850232 [0.6588157411596474, 0.04777579489805913, 0.5883525451389205, 0.1864998736315129, 0.5000008388097721, -0.40803347837997617, -0.39625913798365314, 0.09987995823691108, 0.5176048986508547, 0.15711392302487343, 0.07688758960731683, 2.0358450783834474, -1.954331144444422, 0.10000131600723343, 7.99998769638231, 1.857239006556333, 2.129139814615541, -0.9460253325587721, -2.2512750663195633]
+-1.2904701974748451 reduced X^2 of best position
+-2307.3607130850232 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6588157411596474, 'gamma': 2.0, 'e1': 0.15711392302487343, 'e2': 0.07688758960731683, 'center_x': 2.0358450783834474, 'center_y': -1.954331144444422}, {'gamma_ext': 0.04777579489805913, 'psi_ext': 0.5883525451389205, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.1864998736315129, 'n_sersic': 0.5000008388097721, 'e1': -0.40803347837997617, 'e2': -0.39625913798365314, 'center_x': 1.9925409866712436, 'center_y': -1.724367529552537}, {'amp': 1, 'n_max': -1, 'beta': 0.09987995823691108, 'center_x': 1.9925409866712436, 'center_y': -1.724367529552537}] source result
+[{'amp': 1, 'R_sersic': 0.5176048986508547, 'n_sersic': 4.0, 'e1': 0.15711392302487343, 'e2': 0.07688758960731683, 'center_x': 2.0358450783834474, 'center_y': -1.954331144444422}, {'amp': 1, 'R_sersic': 0.10000131600723343, 'n_sersic': 7.99998769638231, 'e1': 0.15711392302487343, 'e2': 0.07688758960731683, 'center_x': 2.0358450783834474, 'center_y': -1.954331144444422}] lens light result
+[{'ra_image': array([1.85723901, 2.12913981]), 'dec_image': array([-0.94602533, -2.25127507]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+6388.550311565399 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -10401.174165732142 and log likelihood after: -10401.174165732142
+Computing the PSO ...
+iteration of step 1 gave best reconstruction.
+log likelihood before: -4843.710768145915 and log likelihood after: -4843.366210023459
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2307.3546697872002 and log likelihood after: -2307.3546697872002
+Computing the PSO ...
+Converged after 301 iterations!
+Best fit found:  -2111.0641843057447 [0.6145422144054539, 3.834960189800459e-08, -0.41928808919983473, 0.4999972826331301, 0.8521616974512299, 0.023536369338484558, -0.058249816952307944, 0.09983342428984077, 0.10000288703192946, -0.02628222156594538, 0.019617305308815988, 2.5913464999494735, -2.6044065484323493, 0.4635890144003951, 2.425336865144293, 2.320610326046189, 3.0928832450979207, -2.99219420772997, -2.0529999129154444]
+-1.1806846668376647 reduced X^2 of best position
+-2111.0641843057447 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6145422144054539, 'gamma': 2.0, 'e1': -0.02628222156594538, 'e2': 0.019617305308815988, 'center_x': 2.5913464999494735, 'center_y': -2.6044065484323493}, {'gamma_ext': 3.834960189800459e-08, 'psi_ext': -0.41928808919983473, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.4999972826331301, 'n_sersic': 0.8521616974512299, 'e1': 0.023536369338484558, 'e2': -0.058249816952307944, 'center_x': 2.675127593968841, 'center_y': -2.4973548310677574}, {'amp': 1, 'n_max': -1, 'beta': 0.09983342428984077, 'center_x': 2.675127593968841, 'center_y': -2.4973548310677574}] source result
+[{'amp': 1, 'R_sersic': 0.10000288703192946, 'n_sersic': 4.0, 'e1': -0.02628222156594538, 'e2': 0.019617305308815988, 'center_x': 2.5913464999494735, 'center_y': -2.6044065484323493}, {'amp': 1, 'R_sersic': 0.4635890144003951, 'n_sersic': 2.425336865144293, 'e1': -0.02628222156594538, 'e2': 0.019617305308815988, 'center_x': 2.5913464999494735, 'center_y': -2.6044065484323493}] lens light result
+[{'ra_image': array([2.32061033, 3.09288325]), 'dec_image': array([-2.99219421, -2.05299991]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+16871.249028921127 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2111.02056195691 and log likelihood after: -2111.02056195691
+Computing the PSO ...
+Converged after 149 iterations!
+Best fit found:  -4001.5932286716948 [0.7986234559440015, 9.154808618289672e-10, 0.08443441338632399, 0.2256582594655359, 1.5573838376817701, -0.14021246561456083, 0.11398743916196423, 0.09309769016001185, 1.3652092882904043, -0.1594703865387565, -0.008864702464346483, 0.10198104765233852, -0.028370060875920932, 0.10000020608264423, 7.999999534893345, 0.22455635634267923, -0.6179670472815326, -0.4022542568637156, 0.8668180268853243]
+-1.2633285646950891 reduced X^2 of best position
+-4001.5932286716948 log likelihood
+6335 effective number of data points
+[{'theta_E': 0.7986234559440015, 'gamma': 2.0, 'e1': -0.1594703865387565, 'e2': -0.008864702464346483, 'center_x': 0.10198104765233852, 'center_y': -0.028370060875920932}, {'gamma_ext': 9.154808618289672e-10, 'psi_ext': 0.08443441338632399, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.2256582594655359, 'n_sersic': 1.5573838376817701, 'e1': -0.14021246561456083, 'e2': 0.11398743916196423, 'center_x': -0.06077114028530925, 'center_y': 0.30545018393041756}, {'amp': 1, 'n_max': -1, 'beta': 0.09309769016001185, 'center_x': -0.06077114028530925, 'center_y': 0.30545018393041756}] source result
+[{'amp': 1, 'R_sersic': 1.3652092882904043, 'n_sersic': 4.0, 'e1': -0.1594703865387565, 'e2': -0.008864702464346483, 'center_x': 0.10198104765233852, 'center_y': -0.028370060875920932}, {'amp': 1, 'R_sersic': 0.10000020608264423, 'n_sersic': 7.999999534893345, 'e1': -0.1594703865387565, 'e2': -0.008864702464346483, 'center_x': 0.10198104765233852, 'center_y': -0.028370060875920932}] lens light result
+[{'ra_image': array([ 0.22455636, -0.61796705]), 'dec_image': array([-0.40225426,  0.86681803]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+2607.4043719768524 time used for  PSO
+===================
+Converged after 718 iterations!
+Best fit found:  -2164.27934223919 [0.6181632174224951, 0.06598946352624731, -1.1315606632468378, 0.20512390467722755, 4.62822816988449, -0.18274957297995134, 0.0669285367829417, 0.10076320945682228, 4.0375755678289575, 0.004204429768385063, -0.09312161326166646, 0.7753286665699961, -0.7657324593439879, 0.10000020386477453, 7.972060958184606, 1.1340591269073634, 0.29937983942280166, -1.3855972772162632, -0.5202317233908462]
+-1.2104470594178915 reduced X^2 of best position
+-2164.27934223919 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6181632174224951, 'gamma': 2.0, 'e1': 0.004204429768385063, 'e2': -0.09312161326166646, 'center_x': 0.7753286665699961, 'center_y': -0.7657324593439879}, {'gamma_ext': 0.06598946352624731, 'psi_ext': -1.1315606632468378, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.20512390467722755, 'n_sersic': 4.62822816988449, 'e1': -0.18274957297995134, 'e2': 0.0669285367829417, 'center_x': 0.8293568542603895, 'center_y': -0.7390289373471199}, {'amp': 1, 'n_max': -1, 'beta': 0.10076320945682228, 'center_x': 0.8293568542603895, 'center_y': -0.7390289373471199}] source result
+[{'amp': 1, 'R_sersic': 4.0375755678289575, 'n_sersic': 4.0, 'e1': 0.004204429768385063, 'e2': -0.09312161326166646, 'center_x': 0.7753286665699961, 'center_y': -0.7657324593439879}, {'amp': 1, 'R_sersic': 0.10000020386477453, 'n_sersic': 7.972060958184606, 'e1': 0.004204429768385063, 'e2': -0.09312161326166646, 'center_x': 0.7753286665699961, 'center_y': -0.7657324593439879}] lens light result
+[{'ra_image': array([1.13405913, 0.29937984]), 'dec_image': array([-1.38559728, -0.52023172]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+65025.905878543854 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3980.660419343145 and log likelihood after: -3980.660419343145
+Computing the PSO ...
+Converged after 83 iterations!
+Best fit found:  -2307.359999847049 [0.6588236054111825, 0.04779703100475651, 0.5883473294682552, 0.18650264498060365, 0.500001457174927, -0.40816423822812486, -0.39625925101776743, 0.09987982896837107, 0.5176111569554487, 0.15711169510242623, 0.07692028431413697, 2.035844867194899, -1.954330954978577, 0.10000124009949579, 7.999974459259335, 1.8572423610890558, 2.1291359207452674, -0.9460231890339516, -2.25127145464328]
+-1.2904697985721751 reduced X^2 of best position
+-2307.359999847049 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6588236054111825, 'gamma': 2.0, 'e1': 0.15711169510242623, 'e2': 0.07692028431413697, 'center_x': 2.035844867194899, 'center_y': -1.954330954978577}, {'gamma_ext': 0.04779703100475651, 'psi_ext': 0.5883473294682552, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.18650264498060365, 'n_sersic': 0.500001457174927, 'e1': -0.40816423822812486, 'e2': -0.39625925101776743, 'center_x': 1.9925555964270047, 'center_y': -1.724416565506714}, {'amp': 1, 'n_max': -1, 'beta': 0.09987982896837107, 'center_x': 1.9925555964270047, 'center_y': -1.724416565506714}] source result
+[{'amp': 1, 'R_sersic': 0.5176111569554487, 'n_sersic': 4.0, 'e1': 0.15711169510242623, 'e2': 0.07692028431413697, 'center_x': 2.035844867194899, 'center_y': -1.954330954978577}, {'amp': 1, 'R_sersic': 0.10000124009949579, 'n_sersic': 7.999974459259335, 'e1': 0.15711169510242623, 'e2': 0.07692028431413697, 'center_x': 2.035844867194899, 'center_y': -1.954330954978577}] lens light result
+[{'ra_image': array([1.85724236, 2.12913592]), 'dec_image': array([-0.94602319, -2.25127145]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+1979.6023621559143 time used for  PSO
+===================
+iteration of step 1 gave best reconstruction.
+log likelihood before: -2164.277463755674 and log likelihood after: -2150.0279220796483
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2307.353899912618 and log likelihood after: -2307.353899912618
+Computing the PSO ...
+Converged after 136 iterations!
+Best fit found:  -3675.3270921485073 [0.6192847116381005, 0.1579443946173875, 0.25716815481510197, 0.41256874337757354, 0.5066946091374042, -0.30855587297395326, -0.05305811434866911, 0.0969776411560944, 0.10000017000478996, 0.30804405430439397, -0.285827704954724, 1.3486158341405543, -1.3046147693546726, 0.6647666485392862, 2.2616711860909846, 0.9778405928284976, 2.1178129151051968, -1.330646421756367, -0.6368855133439898]
+-1.1528629523677878 reduced X^2 of best position
+-3675.3270921485073 log likelihood
+6376 effective number of data points
+[{'theta_E': 0.6192847116381005, 'gamma': 2.0, 'e1': 0.30804405430439397, 'e2': -0.285827704954724, 'center_x': 1.3486158341405543, 'center_y': -1.3046147693546726}, {'gamma_ext': 0.1579443946173875, 'psi_ext': 0.25716815481510197, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.41256874337757354, 'n_sersic': 0.5066946091374042, 'e1': -0.30855587297395326, 'e2': -0.05305811434866911, 'center_x': 1.472705800660718, 'center_y': -1.3988583587619465}, {'amp': 1, 'n_max': -1, 'beta': 0.0969776411560944, 'center_x': 1.472705800660718, 'center_y': -1.3988583587619465}] source result
+[{'amp': 1, 'R_sersic': 0.10000017000478996, 'n_sersic': 4.0, 'e1': 0.30804405430439397, 'e2': -0.285827704954724, 'center_x': 1.3486158341405543, 'center_y': -1.3046147693546726}, {'amp': 1, 'R_sersic': 0.6647666485392862, 'n_sersic': 2.2616711860909846, 'e1': 0.30804405430439397, 'e2': -0.285827704954724, 'center_x': 1.3486158341405543, 'center_y': -1.3046147693546726}] lens light result
+[{'ra_image': array([0.97784059, 2.11781292]), 'dec_image': array([-1.33064642, -0.63688551]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+7842.260437250137 time used for  PSO
+===================
+Converged after 89 iterations!
+Best fit found:  -1886.9554739206374 [0.6539498394764242, 0.025566460186696678, -1.3462448980069683, 0.05425422963922622, 0.5000451652092174, 0.42959575112055964, 0.3111000132886597, 0.1002476329863153, 0.1000003643045505, 0.024355870779752244, -0.3361404660833739, 1.4943620881410906, -1.4442880037196282, 0.5277962713670276, 2.263962735435388, 2.0422812222648172, 1.0242932615813123, -1.4079279408604195, -2.1592682491902564]
+-1.0553442247878284 reduced X^2 of best position
+-1886.9554739206374 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6539498394764242, 'gamma': 2.0, 'e1': 0.024355870779752244, 'e2': -0.3361404660833739, 'center_x': 1.4943620881410906, 'center_y': -1.4442880037196282}, {'gamma_ext': 0.025566460186696678, 'psi_ext': -1.3462448980069683, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.05425422963922622, 'n_sersic': 0.5000451652092174, 'e1': 0.42959575112055964, 'e2': 0.3111000132886597, 'center_x': 1.4421385465900067, 'center_y': -1.535341088244767}, {'amp': 1, 'n_max': -1, 'beta': 0.1002476329863153, 'center_x': 1.4421385465900067, 'center_y': -1.535341088244767}] source result
+[{'amp': 1, 'R_sersic': 0.1000003643045505, 'n_sersic': 4.0, 'e1': 0.024355870779752244, 'e2': -0.3361404660833739, 'center_x': 1.4943620881410906, 'center_y': -1.4442880037196282}, {'amp': 1, 'R_sersic': 0.5277962713670276, 'n_sersic': 2.263962735435388, 'e1': 0.024355870779752244, 'e2': -0.3361404660833739, 'center_x': 1.4943620881410906, 'center_y': -1.4442880037196282}] lens light result
+[{'ra_image': array([2.04228122, 1.02429326]), 'dec_image': array([-1.40792794, -2.15926825]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+3932.7839398384094 time used for  PSO
+===================
+Converged after 748 iterations!
+Best fit found:  -3740.8543071502327 [0.6981499958465796, 0.04502767132373851, 0.013185157831676165, 0.49997868157115744, 3.534736253163066, 0.09336026713137287, -0.12222817044422483, 0.10035251330125936, 0.4725454110798199, 0.09518648790284263, 0.19758504654635076, -0.46065355571170713, 0.5441211851771705, 1.29318639899469, 7.988687816777522, -0.7846420752496601, 0.32443611299204417, 0.28669129085096007, 0.9577626325104125]
+-1.261458205075108 reduced X^2 of best position
+-3740.8543071502327 log likelihood
+5931 effective number of data points
+[{'theta_E': 0.6981499958465796, 'gamma': 2.0, 'e1': 0.09518648790284263, 'e2': 0.19758504654635076, 'center_x': -0.46065355571170713, 'center_y': 0.5441211851771705}, {'gamma_ext': 0.04502767132373851, 'psi_ext': 0.013185157831676165, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.49997868157115744, 'n_sersic': 3.534736253163066, 'e1': 0.09336026713137287, 'e2': -0.12222817044422483, 'center_x': -0.2647782924588208, 'center_y': 0.7183966806260556}, {'amp': 1, 'n_max': -1, 'beta': 0.10035251330125936, 'center_x': -0.2647782924588208, 'center_y': 0.7183966806260556}] source result
+[{'amp': 1, 'R_sersic': 0.4725454110798199, 'n_sersic': 4.0, 'e1': 0.09518648790284263, 'e2': 0.19758504654635076, 'center_x': -0.46065355571170713, 'center_y': 0.5441211851771705}, {'amp': 1, 'R_sersic': 1.29318639899469, 'n_sersic': 7.988687816777522, 'e1': 0.09518648790284263, 'e2': 0.19758504654635076, 'center_x': -0.46065355571170713, 'center_y': 0.5441211851771705}] lens light result
+[{'ra_image': array([-0.78464208,  0.32443611]), 'dec_image': array([0.28669129, 0.95776263]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+66557.61907625198 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3675.2607418206953 and log likelihood after: -3675.2607418206953
+Computing the PSO ...
+Converged after 128 iterations!
+Best fit found:  -1957.541431821073 [0.6777701365526398, 0.0802565183124828, -0.03414333096462745, 0.22154624176996893, 0.5000306956390053, -0.40069123878512425, -0.2986408794894057, 0.10016915794296134, 1.472445674260499, 0.08072328946871225, -0.08447569290370825, -1.3897857685233954, 1.4023469064203182, 0.1000145629688302, 7.965707795687694, -0.5230820918131518, -1.7773710795074646, 1.86631984841648, 1.200272185910069]
+-1.0948218298775576 reduced X^2 of best position
+-1957.541431821073 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6777701365526398, 'gamma': 2.0, 'e1': 0.08072328946871225, 'e2': -0.08447569290370825, 'center_x': -1.3897857685233954, 'center_y': 1.4023469064203182}, {'gamma_ext': 0.0802565183124828, 'psi_ext': -0.03414333096462745, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.22154624176996893, 'n_sersic': 0.5000306956390053, 'e1': -0.40069123878512425, 'e2': -0.2986408794894057, 'center_x': -1.0480668671858795, 'center_y': 1.6466157776256085}, {'amp': 1, 'n_max': -1, 'beta': 0.10016915794296134, 'center_x': -1.0480668671858795, 'center_y': 1.6466157776256085}] source result
+[{'amp': 1, 'R_sersic': 1.472445674260499, 'n_sersic': 4.0, 'e1': 0.08072328946871225, 'e2': -0.08447569290370825, 'center_x': -1.3897857685233954, 'center_y': 1.4023469064203182}, {'amp': 1, 'R_sersic': 0.1000145629688302, 'n_sersic': 7.965707795687694, 'e1': 0.08072328946871225, 'e2': -0.08447569290370825, 'center_x': -1.3897857685233954, 'center_y': 1.4023469064203182}] lens light result
+[{'ra_image': array([-0.52308209, -1.77737108]), 'dec_image': array([1.86631985, 1.20027219]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+5188.859034538269 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -1886.955421975676 and log likelihood after: -1886.955421975676
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3739.4972227158387 and log likelihood after: -3739.4972227158387
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -1957.5401479226157 and log likelihood after: -1957.5401479226157
+Computing the PSO ...
+Converged after 137 iterations!
+Best fit found:  -881.4545513535617 [0.3279722806418832, 0.1308313194521815, 0.17642232324722099, 0.14395770378461292, 0.5000218661140862, 0.0680856808795903, -0.03392774238564546, 0.10223594248376348, 0.10000321182675131, 0.35465795860471194, 0.10499571596220335, -2.608253381233608, 2.6870910069431257, 0.9808892278610123, 2.0119759079827504, -2.649876632868264, -2.5606070085304493, 2.2212034909823593, 2.8425934679649787]
+-1.0033631774087213 reduced X^2 of best position
+-881.4545513535617 log likelihood
+1757 effective number of data points
+[{'theta_E': 0.3279722806418832, 'gamma': 2.0, 'e1': 0.35465795860471194, 'e2': 0.10499571596220335, 'center_x': -2.608253381233608, 'center_y': 2.6870910069431257}, {'gamma_ext': 0.1308313194521815, 'psi_ext': 0.17642232324722099, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.14395770378461292, 'n_sersic': 0.5000218661140862, 'e1': 0.0680856808795903, 'e2': -0.03392774238564546, 'center_x': -2.423629186901775, 'center_y': 2.965202925485105}, {'amp': 1, 'n_max': -1, 'beta': 0.10223594248376348, 'center_x': -2.423629186901775, 'center_y': 2.965202925485105}] source result
+[{'amp': 1, 'R_sersic': 0.10000321182675131, 'n_sersic': 4.0, 'e1': 0.35465795860471194, 'e2': 0.10499571596220335, 'center_x': -2.608253381233608, 'center_y': 2.6870910069431257}, {'amp': 1, 'R_sersic': 0.9808892278610123, 'n_sersic': 2.0119759079827504, 'e1': 0.35465795860471194, 'e2': 0.10499571596220335, 'center_x': -2.608253381233608, 'center_y': 2.6870910069431257}] lens light result
+[{'ra_image': array([-2.64987663, -2.56060701]), 'dec_image': array([2.22120349, 2.84259347]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+7140.870491266251 time used for  PSO
+===================
+Converged after 116 iterations!
+Best fit found:  -10423.917531355191 [1.0079372668514077, 1.4681359375510172e-09, 0.06481154782266803, 0.45586481102060356, 1.0395779173333097, 0.06374238018831983, 0.3432102311168418, 0.09921223850194402, 0.9840592258376053, 0.06329960241554285, -0.15692940574674147, 3.351023152673223, -3.2862892057144593, 0.9253149480890916, 0.5000015165735757, 2.370631361725757, 3.976050561847895, -4.2977778717788, -3.0119471967663443]
+-2.0897990239284665 reduced X^2 of best position
+-10423.917531355191 log likelihood
+9976 effective number of data points
+[{'theta_E': 1.0079372668514077, 'gamma': 2.0, 'e1': 0.06329960241554285, 'e2': -0.15692940574674147, 'center_x': 3.351023152673223, 'center_y': -3.2862892057144593}, {'gamma_ext': 1.4681359375510172e-09, 'psi_ext': 0.06481154782266803, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.45586481102060356, 'n_sersic': 1.0395779173333097, 'e1': 0.06374238018831983, 'e2': 0.3432102311168418, 'center_x': 3.0768577692970904, 'center_y': -3.5153591646821747}, {'amp': 1, 'n_max': -1, 'beta': 0.09921223850194402, 'center_x': 3.0768577692970904, 'center_y': -3.5153591646821747}] source result
+[{'amp': 1, 'R_sersic': 0.9840592258376053, 'n_sersic': 4.0, 'e1': 0.06329960241554285, 'e2': -0.15692940574674147, 'center_x': 3.351023152673223, 'center_y': -3.2862892057144593}, {'amp': 1, 'R_sersic': 0.9253149480890916, 'n_sersic': 0.5000015165735757, 'e1': 0.06329960241554285, 'e2': -0.15692940574674147, 'center_x': 3.351023152673223, 'center_y': -3.2862892057144593}] lens light result
+[{'ra_image': array([2.37063136, 3.97605056]), 'dec_image': array([-4.29777787, -3.0119472 ]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+4961.319473028183 time used for  PSO
+===================
+Converged after 135 iterations!
+Best fit found:  -4001.5882491815614 [0.79862345758817, 1.0813243203893578e-09, 0.08443555016105753, 0.22565826649197449, 1.5639532119003612, -0.1402125557102861, 0.11398733867733135, 0.09309765792284172, 1.3651676529019416, -0.15947203580499145, -0.008864950752072347, 0.1019810510907594, -0.02837009849622948, 0.10000018045637032, 7.999998424110992, 0.22455531205579554, -0.6179678699570434, -0.4022542185771664, 0.8668179783842259]
+-1.2633269926382198 reduced X^2 of best position
+-4001.5882491815614 log likelihood
+6335 effective number of data points
+[{'theta_E': 0.79862345758817, 'gamma': 2.0, 'e1': -0.15947203580499145, 'e2': -0.008864950752072347, 'center_x': 0.1019810510907594, 'center_y': -0.02837009849622948}, {'gamma_ext': 1.0813243203893578e-09, 'psi_ext': 0.08443555016105753, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.22565826649197449, 'n_sersic': 1.5639532119003612, 'e1': -0.1402125557102861, 'e2': 0.11398733867733135, 'center_x': -0.0607707284466974, 'center_y': 0.30545072041826227}, {'amp': 1, 'n_max': -1, 'beta': 0.09309765792284172, 'center_x': -0.0607707284466974, 'center_y': 0.30545072041826227}] source result
+[{'amp': 1, 'R_sersic': 1.3651676529019416, 'n_sersic': 4.0, 'e1': -0.15947203580499145, 'e2': -0.008864950752072347, 'center_x': 0.1019810510907594, 'center_y': -0.02837009849622948}, {'amp': 1, 'R_sersic': 0.10000018045637032, 'n_sersic': 7.999998424110992, 'e1': -0.15947203580499145, 'e2': -0.008864950752072347, 'center_x': 0.1019810510907594, 'center_y': -0.02837009849622948}] lens light result
+[{'ra_image': array([ 0.22455531, -0.61796787]), 'dec_image': array([-0.40225422,  0.86681798]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+2584.0882108211517 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -881.4543269804974 and log likelihood after: -881.4543269804974
+Computing the PSO ...
+Converged after 167 iterations!
+Best fit found:  -3084.271388289079 [0.634485941764792, 0.10125518933579279, 0.10123110537484079, 0.49986999737531235, 7.997678865227117, 0.021168400307666625, -0.2266276333348657, 0.10401550120901705, 0.6909603332292363, 0.1499371663209254, 0.21552140745976225, -1.8129014433600241, 1.8447205945921823, 0.1000034078010624, 7.999961478942265, -2.1060863317387644, -1.0544483271712726, 2.0458041232860866, 1.2385802362832485]
+-1.265082603892157 reduced X^2 of best position
+-3084.271388289079 log likelihood
+4876 effective number of data points
+[{'theta_E': 0.634485941764792, 'gamma': 2.0, 'e1': 0.1499371663209254, 'e2': 0.21552140745976225, 'center_x': -1.8129014433600241, 'center_y': 1.8447205945921823}, {'gamma_ext': 0.10125518933579279, 'psi_ext': 0.10123110537484079, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.49986999737531235, 'n_sersic': 7.997678865227117, 'e1': 0.021168400307666625, 'e2': -0.2266276333348657, 'center_x': -1.4456854464674693, 'center_y': 1.8524730904854394}, {'amp': 1, 'n_max': -1, 'beta': 0.10401550120901705, 'center_x': -1.4456854464674693, 'center_y': 1.8524730904854394}] source result
+[{'amp': 1, 'R_sersic': 0.6909603332292363, 'n_sersic': 4.0, 'e1': 0.1499371663209254, 'e2': 0.21552140745976225, 'center_x': -1.8129014433600241, 'center_y': 1.8447205945921823}, {'amp': 1, 'R_sersic': 0.1000034078010624, 'n_sersic': 7.999961478942265, 'e1': 0.1499371663209254, 'e2': 0.21552140745976225, 'center_x': -1.8129014433600241, 'center_y': 1.8447205945921823}] lens light result
+[{'ra_image': array([-2.10608633, -1.05444833]), 'dec_image': array([2.04580412, 1.23858024]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+10353.791100025177 time used for  PSO
+===================
+Converged after 128 iterations!
+Best fit found:  -2111.06242097569 [0.6145268377234859, 2.602621563403178e-09, -0.41919857763271673, 0.49999980445196857, 0.8516921675045749, 0.023518912581709916, -0.05815015970771324, 0.0998333561659176, 0.10000020050021217, -0.02626711382473112, 0.019531891533305906, 2.5913461573487235, -2.604407536880252, 0.46336124192758293, 2.4256750649352097, 2.3206037887971678, 3.0928597572377137, -2.992249726098273, -2.0530216464116764]
+-1.1806836806351735 reduced X^2 of best position
+-2111.06242097569 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6145268377234859, 'gamma': 2.0, 'e1': -0.02626711382473112, 'e2': 0.019531891533305906, 'center_x': 2.5913461573487235, 'center_y': -2.604407536880252}, {'gamma_ext': 2.602621563403178e-09, 'psi_ext': -0.41919857763271673, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.49999980445196857, 'n_sersic': 0.8516921675045749, 'e1': 0.023518912581709916, 'e2': -0.05815015970771324, 'center_x': 2.6751029233180903, 'center_y': -2.497387196243622}, {'amp': 1, 'n_max': -1, 'beta': 0.0998333561659176, 'center_x': 2.6751029233180903, 'center_y': -2.497387196243622}] source result
+[{'amp': 1, 'R_sersic': 0.10000020050021217, 'n_sersic': 4.0, 'e1': -0.02626711382473112, 'e2': 0.019531891533305906, 'center_x': 2.5913461573487235, 'center_y': -2.604407536880252}, {'amp': 1, 'R_sersic': 0.46336124192758293, 'n_sersic': 2.4256750649352097, 'e1': -0.02626711382473112, 'e2': 0.019531891533305906, 'center_x': 2.5913461573487235, 'center_y': -2.604407536880252}] lens light result
+[{'ra_image': array([2.32060379, 3.09285976]), 'dec_image': array([-2.99224973, -2.05302165]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+3611.588403940201 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3980.6514156410185 and log likelihood after: -3980.6514156410185
+Warning: All samples (including burn-in) will be saved in backup file '/media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/SDSSJ1650+4251_emcee_backend_CASSA.h5'.
+Warning: backup file '/media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/SDSSJ1650+4251_emcee_backend_CASSA.h5' has been reset!
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3083.6176802160717 and log likelihood after: -3083.6176802160717
+Computing the PSO ...
+Converged after 90 iterations!
+Best fit found:  -2307.35625325606 [0.658854394182964, 0.0478429717266672, 0.5882652192075691, 0.1865296743389745, 0.5000091236318039, -0.40992003304470503, -0.39627696571823445, 0.09988016857216131, 0.5176162710364317, 0.15705344008782454, 0.07694108027087194, 2.0358447811564964, -1.9543308902942707, 0.10000381754793726, 7.9999295555224625, 1.8572395396073953, 2.1291386697294703, -0.9460429380343001, -2.2512843698580025]
+-1.2904677031633445 reduced X^2 of best position
+-2307.35625325606 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.658854394182964, 'gamma': 2.0, 'e1': 0.15705344008782454, 'e2': 0.07694108027087194, 'center_x': 2.0358447811564964, 'center_y': -1.9543308902942707}, {'gamma_ext': 0.0478429717266672, 'psi_ext': 0.5882652192075691, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.1865296743389745, 'n_sersic': 0.5000091236318039, 'e1': -0.40992003304470503, 'e2': -0.39627696571823445, 'center_x': 1.9925691605469693, 'center_y': -1.724551685592422}, {'amp': 1, 'n_max': -1, 'beta': 0.09988016857216131, 'center_x': 1.9925691605469693, 'center_y': -1.724551685592422}] source result
+[{'amp': 1, 'R_sersic': 0.5176162710364317, 'n_sersic': 4.0, 'e1': 0.15705344008782454, 'e2': 0.07694108027087194, 'center_x': 2.0358447811564964, 'center_y': -1.9543308902942707}, {'amp': 1, 'R_sersic': 0.10000381754793726, 'n_sersic': 7.9999295555224625, 'e1': 0.15705344008782454, 'e2': 0.07694108027087194, 'center_x': 2.0358447811564964, 'center_y': -1.9543308902942707}] lens light result
+[{'ra_image': array([1.85723954, 2.12913867]), 'dec_image': array([-0.94604294, -2.25128437]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+2647.6608622074127 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -10400.997442534735 and log likelihood after: -10400.997442534735
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2111.020047465927 and log likelihood after: -2111.020047465927
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2307.350648600026 and log likelihood after: -2307.350648600026
+Warning: All samples (including burn-in) will be saved in backup file '/media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/J212132-082609_emcee_backend_CASSA.h5'.
+Warning: backup file '/media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/J212132-082609_emcee_backend_CASSA.h5' has been reset!
+Converged after 347 iterations!
+Best fit found:  -2065.3044965154786 [0.784021508083497, 2.1977946880857622e-08, 0.328525370921912, 0.3532409013972947, 0.9200818415282739, -0.14945667431357051, 0.4961141408478601, 0.10273904052425133, 0.10527971988576479, -0.08137421963251353, -0.060946627736148846, -0.42644452609204714, 0.3190653439445648, 0.7505673888960278, 0.679193688006956, 0.4421154051481135, -0.9280579504623441, 0.6793093655115839, -0.13078966477403578]
+-1.155092000288299 reduced X^2 of best position
+-2065.3044965154786 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.784021508083497, 'gamma': 2.0, 'e1': -0.08137421963251353, 'e2': -0.060946627736148846, 'center_x': -0.42644452609204714, 'center_y': 0.3190653439445648}, {'gamma_ext': 2.1977946880857622e-08, 'psi_ext': 0.328525370921912, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.3532409013972947, 'n_sersic': 0.9200818415282739, 'e1': -0.14945667431357051, 'e2': 0.4961141408478601, 'center_x': -0.3072032290008305, 'center_y': 0.3760634372888204}, {'amp': 1, 'n_max': -1, 'beta': 0.10273904052425133, 'center_x': -0.3072032290008305, 'center_y': 0.3760634372888204}] source result
+[{'amp': 1, 'R_sersic': 0.10527971988576479, 'n_sersic': 4.0, 'e1': -0.08137421963251353, 'e2': -0.060946627736148846, 'center_x': -0.42644452609204714, 'center_y': 0.3190653439445648}, {'amp': 1, 'R_sersic': 0.7505673888960278, 'n_sersic': 0.679193688006956, 'e1': -0.08137421963251353, 'e2': -0.060946627736148846, 'center_x': -0.42644452609204714, 'center_y': 0.3190653439445648}] lens light result
+[{'ra_image': array([ 0.44211541, -0.92805795]), 'dec_image': array([ 0.67930937, -0.13078966]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+26862.18424487114 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2064.646040363448 and log likelihood after: -2064.646040363448
+Computing the PSO ...
+Computing the MCMC...
+Number of walkers =  152
+Burn-in iterations:  0
+Sampling iterations (in current run): 10
+1384.6237981319427 time taken for MCMC sampling
+[DONE] SDSSJ1650+4251
+✅ SDSSJ1650+4251
+Computing the MCMC...
+Number of walkers =  152
+Burn-in iterations:  0
+Sampling iterations (in current run): 10
+1263.8734102249146 time taken for MCMC sampling
+[DONE] J212132-082609
+✅ J212132-082609
+Converged after 841 iterations!
+Best fit found:  -2460.6664906933784 [0.7341096253613664, 0.020263530468441208, 0.7338476428464931, 0.04002972031132707, 7.999955819821105, 0.23284946083019145, 0.3680190395372453, 0.0994659529968955, 0.2993079430322665, 0.09218620772084439, 0.020174015171377756, -1.8965409803085682, 1.8544887462080932, 4.822432549429349, 1.4450724160817032, -1.767426297804677, -2.25685606344715, 0.9881777010817312, 2.3476401862504472]
+-1.3762116838329856 reduced X^2 of best position
+-2460.6664906933784 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.7341096253613664, 'gamma': 2.0, 'e1': 0.09218620772084439, 'e2': 0.020174015171377756, 'center_x': -1.8965409803085682, 'center_y': 1.8544887462080932}, {'gamma_ext': 0.020263530468441208, 'psi_ext': 0.7338476428464931, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.04002972031132707, 'n_sersic': 7.999955819821105, 'e1': 0.23284946083019145, 'e2': 0.3680190395372453, 'center_x': -1.8916423577773098, 'center_y': 1.7737689818411364}, {'amp': 1, 'n_max': -1, 'beta': 0.0994659529968955, 'center_x': -1.8916423577773098, 'center_y': 1.7737689818411364}] source result
+[{'amp': 1, 'R_sersic': 0.2993079430322665, 'n_sersic': 4.0, 'e1': 0.09218620772084439, 'e2': 0.020174015171377756, 'center_x': -1.8965409803085682, 'center_y': 1.8544887462080932}, {'amp': 1, 'R_sersic': 4.822432549429349, 'n_sersic': 1.4450724160817032, 'e1': 0.09218620772084439, 'e2': 0.020174015171377756, 'center_x': -1.8965409803085682, 'center_y': 1.8544887462080932}] lens light result
+[{'ra_image': array([-1.7674263 , -2.25685606]), 'dec_image': array([0.9881777 , 2.34764019]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+70647.83955025673 time used for  PSO
+===================
+Converged after 92 iterations!
+Best fit found:  -1957.5024999827817 [0.6776924199253407, 0.08029549005651768, -0.032272544128662595, 0.22159355700879113, 0.5000284680421571, -0.401104142209544, -0.29849851321467913, 0.10016700125994062, 1.4497955728224698, 0.08080471643380006, -0.08407028168809719, -1.389760276981406, 1.402324173474787, 0.10000258554454135, 7.985538885496534, -0.5230572573976946, -1.7774418376622647, 1.866345508754772, 1.2002542841105943]
+-1.0948000559187818 reduced X^2 of best position
+-1957.5024999827817 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6776924199253407, 'gamma': 2.0, 'e1': 0.08080471643380006, 'e2': -0.08407028168809719, 'center_x': -1.389760276981406, 'center_y': 1.402324173474787}, {'gamma_ext': 0.08029549005651768, 'psi_ext': -0.032272544128662595, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.22159355700879113, 'n_sersic': 0.5000284680421571, 'e1': -0.401104142209544, 'e2': -0.29849851321467913, 'center_x': -1.0484517744096244, 'center_y': 1.647005909114275}, {'amp': 1, 'n_max': -1, 'beta': 0.10016700125994062, 'center_x': -1.0484517744096244, 'center_y': 1.647005909114275}] source result
+[{'amp': 1, 'R_sersic': 1.4497955728224698, 'n_sersic': 4.0, 'e1': 0.08080471643380006, 'e2': -0.08407028168809719, 'center_x': -1.389760276981406, 'center_y': 1.402324173474787}, {'amp': 1, 'R_sersic': 0.10000258554454135, 'n_sersic': 7.985538885496534, 'e1': 0.08080471643380006, 'e2': -0.08407028168809719, 'center_x': -1.389760276981406, 'center_y': 1.402324173474787}] lens light result
+[{'ra_image': array([-0.52305726, -1.77744184]), 'dec_image': array([1.86634551, 1.20025428]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+3934.803086042404 time used for  PSO
+===================
+iteration of step 4 gave best reconstruction.
+log likelihood before: -2459.7848569106036 and log likelihood after: -2400.788492324201
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -1957.5008340055997 and log likelihood after: -1957.5008340055997
+Computing the PSO ...
+Converged after 94 iterations!
+Best fit found:  -3084.237018495621 [0.6344530945724912, 0.10131455307438768, 0.10079655852856063, 0.499971134957815, 7.998456250131522, 0.02121883300858724, -0.22238587604710922, 0.10401647312204232, 0.6905355548570372, 0.1500851283282389, 0.2154808846608698, -1.8128914809837664, 1.8447214022457763, 0.10000081638822002, 7.999868529491888, -2.106110530533833, -1.0544570971759661, 2.04577319884099, 1.238589117789317]
+-1.2650685063558742 reduced X^2 of best position
+-3084.237018495621 log likelihood
+4876 effective number of data points
+[{'theta_E': 0.6344530945724912, 'gamma': 2.0, 'e1': 0.1500851283282389, 'e2': 0.2154808846608698, 'center_x': -1.8128914809837664, 'center_y': 1.8447214022457763}, {'gamma_ext': 0.10131455307438768, 'psi_ext': 0.10079655852856063, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.499971134957815, 'n_sersic': 7.998456250131522, 'e1': 0.02121883300858724, 'e2': -0.22238587604710922, 'center_x': -1.4454385335822346, 'center_y': 1.852496888342636}, {'amp': 1, 'n_max': -1, 'beta': 0.10401647312204232, 'center_x': -1.4454385335822346, 'center_y': 1.852496888342636}] source result
+[{'amp': 1, 'R_sersic': 0.6905355548570372, 'n_sersic': 4.0, 'e1': 0.1500851283282389, 'e2': 0.2154808846608698, 'center_x': -1.8128914809837664, 'center_y': 1.8447214022457763}, {'amp': 1, 'R_sersic': 0.10000081638822002, 'n_sersic': 7.999868529491888, 'e1': 0.1500851283282389, 'e2': 0.2154808846608698, 'center_x': -1.8128914809837664, 'center_y': 1.8447214022457763}] lens light result
+[{'ra_image': array([-2.10611053, -1.0544571 ]), 'dec_image': array([2.0457732 , 1.23858912]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+3889.386268377304 time used for  PSO
+===================
+Converged after 182 iterations!
+Best fit found:  -2111.0623827022873 [0.6145233387893393, 4.231646283916734e-10, -0.4191989116836182, 0.4999999992429264, 0.8516962075474761, 0.023523960952006498, -0.05814855883290809, 0.0998331414327685, 0.1000000003100159, -0.026264384415024936, 0.019525100003789216, 2.59134643716937, -2.6044092681544333, 0.4632971645682546, 2.425665971541155, 2.320604815562976, 3.0928569936332715, -2.9922488457192524, -2.0530243649456916]
+-1.1806836592294672 reduced X^2 of best position
+-2111.0623827022873 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6145233387893393, 'gamma': 2.0, 'e1': -0.026264384415024936, 'e2': 0.019525100003789216, 'center_x': 2.59134643716937, 'center_y': -2.6044092681544333}, {'gamma_ext': 4.231646283916734e-10, 'psi_ext': -0.4191989116836182, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.4999999992429264, 'n_sersic': 0.8516962075474761, 'e1': 0.023523960952006498, 'e2': -0.05814855883290809, 'center_x': 2.6751034468560944, 'center_y': -2.4973892271927216}, {'amp': 1, 'n_max': -1, 'beta': 0.0998331414327685, 'center_x': 2.6751034468560944, 'center_y': -2.4973892271927216}] source result
+[{'amp': 1, 'R_sersic': 0.1000000003100159, 'n_sersic': 4.0, 'e1': -0.026264384415024936, 'e2': 0.019525100003789216, 'center_x': 2.59134643716937, 'center_y': -2.6044092681544333}, {'amp': 1, 'R_sersic': 0.4632971645682546, 'n_sersic': 2.425665971541155, 'e1': -0.026264384415024936, 'e2': 0.019525100003789216, 'center_x': 2.59134643716937, 'center_y': -2.6044092681544333}] lens light result
+[{'ra_image': array([2.32060482, 3.09285699]), 'dec_image': array([-2.99224885, -2.05302436]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+4175.76767539978 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3083.59230656734 and log likelihood after: -3083.59230656734
+Computing the PSO ...
+Converged after 835 iterations!
+Best fit found:  -4370.8716355256365 [1.2725176906509288, 0.024768547723480177, 0.03190781397415844, 0.49998102628213065, 0.5000015575410941, 0.007770308876024596, -0.0932270449425779, 0.10080430839088123, 0.5019999114419323, 0.19035864814626288, 0.23074993240982922, 2.046069921718374, -3.1610346361676305, 0.523443148291878, 0.5000276563606737, 1.2090792523869462, 2.4694721711139045, -1.6413725229085006, -4.011266005948753]
+-1.3710387815325082 reduced X^2 of best position
+-4370.8716355256365 log likelihood
+6376 effective number of data points
+[{'theta_E': 1.2725176906509288, 'gamma': 2.0, 'e1': 0.19035864814626288, 'e2': 0.23074993240982922, 'center_x': 2.046069921718374, 'center_y': -3.1610346361676305}, {'gamma_ext': 0.024768547723480177, 'psi_ext': 0.03190781397415844, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.49998102628213065, 'n_sersic': 0.5000015575410941, 'e1': 0.007770308876024596, 'e2': -0.0932270449425779, 'center_x': 1.8154249652538916, 'center_y': -2.890098364159803}, {'amp': 1, 'n_max': -1, 'beta': 0.10080430839088123, 'center_x': 1.8154249652538916, 'center_y': -2.890098364159803}] source result
+[{'amp': 1, 'R_sersic': 0.5019999114419323, 'n_sersic': 4.0, 'e1': 0.19035864814626288, 'e2': 0.23074993240982922, 'center_x': 2.046069921718374, 'center_y': -3.1610346361676305}, {'amp': 1, 'R_sersic': 0.523443148291878, 'n_sersic': 0.5000276563606737, 'e1': 0.19035864814626288, 'e2': 0.23074993240982922, 'center_x': 2.046069921718374, 'center_y': -3.1610346361676305}] lens light result
+[{'ra_image': array([1.20907925, 2.46947217]), 'dec_image': array([-1.64137252, -4.01126601]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+73039.53914117813 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2111.0205505187905 and log likelihood after: -2111.0205505187905
+Computing the PSO ...
+iteration of step 1 gave best reconstruction.
+log likelihood before: -4370.871324991663 and log likelihood after: -4350.53189482698
+Computing the PSO ...
+Converged after 169 iterations!
+Best fit found:  -4354.599307523907 [1.00754135606983, 0.18427999536393241, 0.0888568982996199, 0.12156405483116052, 0.5000080475004272, -0.39726017561581617, -0.11554824885290499, 0.10142880839915612, 0.9916045403835343, 0.2122177149846234, 0.13084529143959314, 4.21263937526664, -4.278164279537888, 0.3764630198066328, 0.8904039286797735, 4.734484905574878, 4.243413184421003, -5.358357936271551, -3.6429714002542406]
+-1.0784049795750141 reduced X^2 of best position
+-4354.599307523907 log likelihood
+8076 effective number of data points
+[{'theta_E': 1.00754135606983, 'gamma': 2.0, 'e1': 0.2122177149846234, 'e2': 0.13084529143959314, 'center_x': 4.21263937526664, 'center_y': -4.278164279537888}, {'gamma_ext': 0.18427999536393241, 'psi_ext': 0.0888568982996199, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.12156405483116052, 'n_sersic': 0.5000080475004272, 'e1': -0.39726017561581617, 'e2': -0.11554824885290499, 'center_x': 3.6309714802405457, 'center_y': -5.5017793190459034}, {'amp': 1, 'n_max': -1, 'beta': 0.10142880839915612, 'center_x': 3.6309714802405457, 'center_y': -5.5017793190459034}] source result
+[{'amp': 1, 'R_sersic': 0.9916045403835343, 'n_sersic': 4.0, 'e1': 0.2122177149846234, 'e2': 0.13084529143959314, 'center_x': 4.21263937526664, 'center_y': -4.278164279537888}, {'amp': 1, 'R_sersic': 0.3764630198066328, 'n_sersic': 0.8904039286797735, 'e1': 0.2122177149846234, 'e2': 0.13084529143959314, 'center_x': 4.21263937526664, 'center_y': -4.278164279537888}] lens light result
+[{'ra_image': array([4.73448491, 4.24341318]), 'dec_image': array([-5.35835794, -3.6429714 ]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+13350.340876817703 time used for  PSO
+===================
+Converged after 122 iterations!
+Best fit found:  -3675.3260784334634 [0.6192381404094969, 0.15801051724210902, 0.25720528015612865, 0.41257679068917646, 0.5074560914804153, -0.30856703024187776, -0.053069780498531824, 0.09697697666642338, 0.10000016825039706, 0.3080543063041977, -0.28583499236676757, 1.3486158935786943, -1.304611440018863, 0.6648373832859298, 2.2618189465444876, 0.9778401567480033, 2.1178108044359063, -1.3306465851113016, -0.6369057980431462]
+-1.1528626343894177 reduced X^2 of best position
+-3675.3260784334634 log likelihood
+6376 effective number of data points
+[{'theta_E': 0.6192381404094969, 'gamma': 2.0, 'e1': 0.3080543063041977, 'e2': -0.28583499236676757, 'center_x': 1.3486158935786943, 'center_y': -1.304611440018863}, {'gamma_ext': 0.15801051724210902, 'psi_ext': 0.25720528015612865, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.41257679068917646, 'n_sersic': 0.5074560914804153, 'e1': -0.30856703024187776, 'e2': -0.053069780498531824, 'center_x': 1.4726596490546582, 'center_y': -1.3989679107122324}, {'amp': 1, 'n_max': -1, 'beta': 0.09697697666642338, 'center_x': 1.4726596490546582, 'center_y': -1.3989679107122324}] source result
+[{'amp': 1, 'R_sersic': 0.10000016825039706, 'n_sersic': 4.0, 'e1': 0.3080543063041977, 'e2': -0.28583499236676757, 'center_x': 1.3486158935786943, 'center_y': -1.304611440018863}, {'amp': 1, 'R_sersic': 0.6648373832859298, 'n_sersic': 2.2618189465444876, 'e1': 0.3080543063041977, 'e2': -0.28583499236676757, 'center_x': 1.3486158935786943, 'center_y': -1.304611440018863}] lens light result
+[{'ra_image': array([0.97784016, 2.1178108 ]), 'dec_image': array([-1.33064659, -0.6369058 ]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+7628.985672235489 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -4354.514905214326 and log likelihood after: -4354.514905214326
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3675.256112035097 and log likelihood after: -3675.256112035097
+Computing the PSO ...
+Converged after 106 iterations!
+Best fit found:  -1957.498280442761 [0.6776732028116723, 0.08029868530377657, -0.03235600302555711, 0.22160922672649044, 0.500004170830737, -0.40310088544833506, -0.2980478293224366, 0.10016762711750908, 1.4488337875416195, 0.08080603228046894, -0.08414395476963774, -1.3897639169745306, 1.4022920720395804, 0.10000078854914604, 7.999959098086655, -0.52306560720179, -1.7774310987758537, 1.866322228296258, 1.2002606873679058]
+-1.0947976959970698 reduced X^2 of best position
+-1957.498280442761 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6776732028116723, 'gamma': 2.0, 'e1': 0.08080603228046894, 'e2': -0.08414395476963774, 'center_x': -1.3897639169745306, 'center_y': 1.4022920720395804}, {'gamma_ext': 0.08029868530377657, 'psi_ext': -0.03235600302555711, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.22160922672649044, 'n_sersic': 0.500004170830737, 'e1': -0.40310088544833506, 'e2': -0.2980478293224366, 'center_x': -1.0484163138190739, 'center_y': 1.6469638842586267}, {'amp': 1, 'n_max': -1, 'beta': 0.10016762711750908, 'center_x': -1.0484163138190739, 'center_y': 1.6469638842586267}] source result
+[{'amp': 1, 'R_sersic': 1.4488337875416195, 'n_sersic': 4.0, 'e1': 0.08080603228046894, 'e2': -0.08414395476963774, 'center_x': -1.3897639169745306, 'center_y': 1.4022920720395804}, {'amp': 1, 'R_sersic': 0.10000078854914604, 'n_sersic': 7.999959098086655, 'e1': 0.08080603228046894, 'e2': -0.08414395476963774, 'center_x': -1.3897639169745306, 'center_y': 1.4022920720395804}] lens light result
+[{'ra_image': array([-0.52306561, -1.7774311 ]), 'dec_image': array([1.86632223, 1.20026069]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+3450.2512259483337 time used for  PSO
+===================
+Converged after 173 iterations!
+Best fit found:  -10423.913889568381 [1.007964217540232, 1.9999800240808948e-10, 0.06482961222335087, 0.4558443026160057, 1.0410587088201684, 0.06373602002950371, 0.34315842236875765, 0.0992131895441278, 0.9837592411231454, 0.06331374116153109, -0.15687267661500628, 3.3510228428998317, -3.286288690234542, 0.9253158094010762, 0.5000001033557174, 2.370613804221976, 3.9760451260517526, -4.297799485774168, -3.011942780089904]
+-2.0897982938188413 reduced X^2 of best position
+-10423.913889568381 log likelihood
+9976 effective number of data points
+[{'theta_E': 1.007964217540232, 'gamma': 2.0, 'e1': 0.06331374116153109, 'e2': -0.15687267661500628, 'center_x': 3.3510228428998317, 'center_y': -3.286288690234542}, {'gamma_ext': 1.9999800240808948e-10, 'psi_ext': 0.06482961222335087, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.4558443026160057, 'n_sersic': 1.0410587088201684, 'e1': 0.06373602002950371, 'e2': 0.34315842236875765, 'center_x': 3.0768388679704786, 'center_y': -3.5153585982913937}, {'amp': 1, 'n_max': -1, 'beta': 0.0992131895441278, 'center_x': 3.0768388679704786, 'center_y': -3.5153585982913937}] source result
+[{'amp': 1, 'R_sersic': 0.9837592411231454, 'n_sersic': 4.0, 'e1': 0.06331374116153109, 'e2': -0.15687267661500628, 'center_x': 3.3510228428998317, 'center_y': -3.286288690234542}, {'amp': 1, 'R_sersic': 0.9253158094010762, 'n_sersic': 0.5000001033557174, 'e1': 0.06331374116153109, 'e2': -0.15687267661500628, 'center_x': 3.3510228428998317, 'center_y': -3.286288690234542}] lens light result
+[{'ra_image': array([2.3706138 , 3.97604513]), 'dec_image': array([-4.29779949, -3.01194278]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+6890.15376830101 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -1957.4965932101277 and log likelihood after: -1957.4965932101277
+Warning: All samples (including burn-in) will be saved in backup file '/media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/J0526-3933_emcee_backend_CASSA.h5'.
+Warning: backup file '/media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/J0526-3933_emcee_backend_CASSA.h5' has been reset!
+Converged after 338 iterations!
+Best fit found:  -2791.3502636173457 [0.8365424774219905, 0.021766137876196287, -0.1299591738095927, 0.47429022845564, 0.8246780863565338, -0.2667026048498914, 0.49998223620289556, 0.10147731746595108, 0.6508723309935278, 0.23227777905052446, 0.0044111080693515015, -1.1369546700453665, 1.2430263457329516, 0.10011306498798789, 7.999026207184307, -0.8449578888636081, -1.3217145356574531, 1.6850598820355382, 0.07066931471288711]
+-1.144934480564949 reduced X^2 of best position
+-2791.3502636173457 log likelihood
+4876 effective number of data points
+[{'theta_E': 0.8365424774219905, 'gamma': 2.0, 'e1': 0.23227777905052446, 'e2': 0.0044111080693515015, 'center_x': -1.1369546700453665, 'center_y': 1.2430263457329516}, {'gamma_ext': 0.021766137876196287, 'psi_ext': -0.1299591738095927, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.47429022845564, 'n_sersic': 0.8246780863565338, 'e1': -0.2667026048498914, 'e2': 0.49998223620289556, 'center_x': -1.1925375621051977, 'center_y': 0.9439295369852685}, {'amp': 1, 'n_max': -1, 'beta': 0.10147731746595108, 'center_x': -1.1925375621051977, 'center_y': 0.9439295369852685}] source result
+[{'amp': 1, 'R_sersic': 0.6508723309935278, 'n_sersic': 4.0, 'e1': 0.23227777905052446, 'e2': 0.0044111080693515015, 'center_x': -1.1369546700453665, 'center_y': 1.2430263457329516}, {'amp': 1, 'R_sersic': 0.10011306498798789, 'n_sersic': 7.999026207184307, 'e1': 0.23227777905052446, 'e2': 0.0044111080693515015, 'center_x': -1.1369546700453665, 'center_y': 1.2430263457329516}] lens light result
+[{'ra_image': array([-0.84495789, -1.32171454]), 'dec_image': array([1.68505988, 0.07066931]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+28447.448050022125 time used for  PSO
+===================
+Converged after 207 iterations!
+Best fit found:  -1886.4474533761406 [0.6539767139853224, 0.025664153010754597, -1.346233076643601, 0.05439851859304582, 0.5004340871063118, 0.4308795964592493, -0.4999819574239251, 0.10024794949764329, 0.10000048747620524, 0.02427194163459094, -0.3360726768637594, 1.4943622047387801, -1.4442881558419502, 0.5278818188521927, 2.262866648873352, 2.042248115698493, 1.0242921120882365, -1.4079213731502953, -2.1592731494930613]
+-1.0550600969665216 reduced X^2 of best position
+-1886.4474533761406 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6539767139853224, 'gamma': 2.0, 'e1': 0.02427194163459094, 'e2': -0.3360726768637594, 'center_x': 1.4943622047387801, 'center_y': -1.4442881558419502}, {'gamma_ext': 0.025664153010754597, 'psi_ext': -1.346233076643601, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.05439851859304582, 'n_sersic': 0.5004340871063118, 'e1': 0.4308795964592493, 'e2': -0.4999819574239251, 'center_x': 1.4421677957902919, 'center_y': -1.535106633013596}, {'amp': 1, 'n_max': -1, 'beta': 0.10024794949764329, 'center_x': 1.4421677957902919, 'center_y': -1.535106633013596}] source result
+[{'amp': 1, 'R_sersic': 0.10000048747620524, 'n_sersic': 4.0, 'e1': 0.02427194163459094, 'e2': -0.3360726768637594, 'center_x': 1.4943622047387801, 'center_y': -1.4442881558419502}, {'amp': 1, 'R_sersic': 0.5278818188521927, 'n_sersic': 2.262866648873352, 'e1': 0.02427194163459094, 'e2': -0.3360726768637594, 'center_x': 1.4943622047387801, 'center_y': -1.4442881558419502}] lens light result
+[{'ra_image': array([2.04224812, 1.02429211]), 'dec_image': array([-1.40792137, -2.15927315]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+9031.59699344635 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -10400.929120833325 and log likelihood after: -10400.929120833325
+Computing the PSO ...
+Converged after 772 iterations!
+Best fit found:  -12596.173173117582 [1.51637672184783, 0.13914062783610084, 0.4617356647552909, 0.21349831780285783, 0.501338535125695, -0.0802506020712765, -0.055044499095598304, 0.10027795187894616, 0.7375616492960778, 0.09698751766384593, 0.11074081187309481, -1.3553620034083858, 1.334249463997195, 0.10001175900166988, 7.999996324563031, -0.5816996194307567, -1.2788477804729046, 2.935685466529667, 0.12697969605391746]
+-1.752389144841066 reduced X^2 of best position
+-12596.173173117582 log likelihood
+14376 effective number of data points
+[{'theta_E': 1.51637672184783, 'gamma': 2.0, 'e1': 0.09698751766384593, 'e2': 0.11074081187309481, 'center_x': -1.3553620034083858, 'center_y': 1.334249463997195}, {'gamma_ext': 0.13914062783610084, 'psi_ext': 0.4617356647552909, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.21349831780285783, 'n_sersic': 0.501338535125695, 'e1': -0.0802506020712765, 'e2': -0.055044499095598304, 'center_x': -1.3765764498766795, 'center_y': 1.8344710512413185}, {'amp': 1, 'n_max': -1, 'beta': 0.10027795187894616, 'center_x': -1.3765764498766795, 'center_y': 1.8344710512413185}] source result
+[{'amp': 1, 'R_sersic': 0.7375616492960778, 'n_sersic': 4.0, 'e1': 0.09698751766384593, 'e2': 0.11074081187309481, 'center_x': -1.3553620034083858, 'center_y': 1.334249463997195}, {'amp': 1, 'R_sersic': 0.10001175900166988, 'n_sersic': 7.999996324563031, 'e1': 0.09698751766384593, 'e2': 0.11074081187309481, 'center_x': -1.3553620034083858, 'center_y': 1.334249463997195}] lens light result
+[{'ra_image': array([-0.58169962, -1.27884778]), 'dec_image': array([2.93568547, 0.1269797 ]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+76009.33314085007 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2791.3434922049487 and log likelihood after: -2791.3434922049487
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -1886.447277763505 and log likelihood after: -1886.447277763505
+Computing the PSO ...
+Converged after 168 iterations!
+Best fit found:  -2111.062374302957 [0.6145206236972147, 8.392638042641003e-11, -0.4191986451515422, 0.49999999954626445, 0.851669979139744, 0.023522113408227355, -0.058148572315516046, 0.09983314573996664, 0.10000000523220372, -0.026262246221000797, 0.019515883536612138, 2.591346413641105, -2.604408788633803, 0.4632987138286225, 2.4256658070845565, 2.320604466749169, 3.092857116483882, -2.9922479166907396, -2.0530242097795637]
+-1.180683654531855 reduced X^2 of best position
+-2111.062374302957 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6145206236972147, 'gamma': 2.0, 'e1': -0.026262246221000797, 'e2': 0.019515883536612138, 'center_x': 2.591346413641105, 'center_y': -2.604408788633803}, {'gamma_ext': 8.392638042641003e-11, 'psi_ext': -0.4191986451515422, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.49999999954626445, 'n_sersic': 0.851669979139744, 'e1': 0.023522113408227355, 'e2': -0.058148572315516046, 'center_x': 2.675103958250703, 'center_y': -2.497389142509168}, {'amp': 1, 'n_max': -1, 'beta': 0.09983314573996664, 'center_x': 2.675103958250703, 'center_y': -2.497389142509168}] source result
+[{'amp': 1, 'R_sersic': 0.10000000523220372, 'n_sersic': 4.0, 'e1': -0.026262246221000797, 'e2': 0.019515883536612138, 'center_x': 2.591346413641105, 'center_y': -2.604408788633803}, {'amp': 1, 'R_sersic': 0.4632987138286225, 'n_sersic': 2.4256658070845565, 'e1': -0.026262246221000797, 'e2': 0.019515883536612138, 'center_x': 2.591346413641105, 'center_y': -2.604408788633803}] lens light result
+[{'ra_image': array([2.32060447, 3.09285712]), 'dec_image': array([-2.99224792, -2.05302421]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+3143.922575712204 time used for  PSO
+===================
+Converged after 374 iterations!
+Best fit found:  -1995.311192416106 [0.4612074576719133, 0.17587159054316695, -0.019878313404270934, 0.20982301270518808, 0.5000000851063113, 0.04712549900709586, 0.49999992942150495, 0.10138793936083255, 0.10000064532163397, 0.09820114365460343, -0.0322938897066475, -2.896755437321098, 2.9656375511845936, 0.33319405737214786, 4.458368638858863, -2.84808121097258, -2.9198670084845846, 2.460261368155351, 3.2658201444873955]
+-1.1405036824327557 reduced X^2 of best position
+-1995.311192416106 log likelihood
+3499 effective number of data points
+[{'theta_E': 0.4612074576719133, 'gamma': 2.0, 'e1': 0.09820114365460343, 'e2': -0.0322938897066475, 'center_x': -2.896755437321098, 'center_y': 2.9656375511845936}, {'gamma_ext': 0.17587159054316695, 'psi_ext': -0.019878313404270934, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.20982301270518808, 'n_sersic': 0.5000000851063113, 'e1': 0.04712549900709586, 'e2': 0.49999992942150495, 'center_x': -2.361164367366281, 'center_y': 3.345663178434367}, {'amp': 1, 'n_max': -1, 'beta': 0.10138793936083255, 'center_x': -2.361164367366281, 'center_y': 3.345663178434367}] source result
+[{'amp': 1, 'R_sersic': 0.10000064532163397, 'n_sersic': 4.0, 'e1': 0.09820114365460343, 'e2': -0.0322938897066475, 'center_x': -2.896755437321098, 'center_y': 2.9656375511845936}, {'amp': 1, 'R_sersic': 0.33319405737214786, 'n_sersic': 4.458368638858863, 'e1': 0.09820114365460343, 'e2': -0.0322938897066475, 'center_x': -2.896755437321098, 'center_y': 2.9656375511845936}] lens light result
+[{'ra_image': array([-2.84808121, -2.91986701]), 'dec_image': array([2.46026137, 3.26582014]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+22830.869516134262 time used for  PSO
+===================
+iteration of step 1 gave best reconstruction.
+log likelihood before: -12595.682995095187 and log likelihood after: -12404.92606665406
+Computing the PSO ...
+Computing the MCMC...
+Number of walkers =  152
+Burn-in iterations:  0
+Sampling iterations (in current run): 10
+1195.589676141739 time taken for MCMC sampling
+[DONE] J0526-3933
+✅ J0526-3933
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2111.0206502196224 and log likelihood after: -2111.0206502196224
+Computing the PSO ...
+Converged after 773 iterations!
+Best fit found:  -3623.3254316889943 [0.963982591632846, 0.12099592102147814, 0.029090157520512375, 0.056695264532392924, 4.272989524383266, 0.49946573497342556, -0.49999209467872086, 0.1021467249271512, 0.2835222003721227, 0.16952393837290516, 0.028626790832308416, 0.5439577073531553, -0.031581088213368004, 0.3277413246716441, 0.5005750659453267, 0.9851997494519704, -1.0471115401453215, -0.07121380595293218, 0.17128301365103404]
+-1.1365512646452303 reduced X^2 of best position
+-3623.3254316889943 log likelihood
+6376 effective number of data points
+[{'theta_E': 0.963982591632846, 'gamma': 2.0, 'e1': 0.16952393837290516, 'e2': 0.028626790832308416, 'center_x': 0.5439577073531553, 'center_y': -0.031581088213368004}, {'gamma_ext': 0.12099592102147814, 'psi_ext': 0.029090157520512375, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.056695264532392924, 'n_sersic': 4.272989524383266, 'e1': 0.49946573497342556, 'e2': -0.49999209467872086, 'center_x': -0.029832840601985544, 'center_y': 0.035448262471970866}, {'amp': 1, 'n_max': -1, 'beta': 0.1021467249271512, 'center_x': -0.029832840601985544, 'center_y': 0.035448262471970866}] source result
+[{'amp': 1, 'R_sersic': 0.2835222003721227, 'n_sersic': 4.0, 'e1': 0.16952393837290516, 'e2': 0.028626790832308416, 'center_x': 0.5439577073531553, 'center_y': -0.031581088213368004}, {'amp': 1, 'R_sersic': 0.3277413246716441, 'n_sersic': 0.5005750659453267, 'e1': 0.16952393837290516, 'e2': 0.028626790832308416, 'center_x': 0.5439577073531553, 'center_y': -0.031581088213368004}] lens light result
+[{'ra_image': array([ 0.98519975, -1.04711154]), 'dec_image': array([-0.07121381,  0.17128301]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+76757.0011601448 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -1995.3100012421046 and log likelihood after: -1995.3100012421046
+Computing the PSO ...
+iteration of step 6 gave best reconstruction.
+log likelihood before: -3623.3237051497335 and log likelihood after: -3616.137172348858
+Computing the PSO ...
+Converged after 307 iterations!
+Best fit found:  -5629.984177028235 [1.1957153129852796, 0.06579408746795183, -0.2159007473764503, 0.30231661574414215, 0.5000099304059278, -0.040984834737598064, -0.26137120874090997, 0.08966290785442244, 0.1000019382386228, -0.05775540704262545, -0.11730559990827916, -1.824952154330616, 1.7969764414675595, 4.997730141662156, 6.857348308226685, -1.96191240165105, -0.9673029131462538, 2.153700374110189, 0.147775622407534]
+-1.1287057291556204 reduced X^2 of best position
+-5629.984177028235 log likelihood
+9976 effective number of data points
+[{'theta_E': 1.1957153129852796, 'gamma': 2.0, 'e1': -0.05775540704262545, 'e2': -0.11730559990827916, 'center_x': -1.824952154330616, 'center_y': 1.7969764414675595}, {'gamma_ext': 0.06579408746795183, 'psi_ext': -0.2159007473764503, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.30231661574414215, 'n_sersic': 0.5000099304059278, 'e1': -0.040984834737598064, 'e2': -0.26137120874090997, 'center_x': -1.415151144572371, 'center_y': 1.1477598137656373}, {'amp': 1, 'n_max': -1, 'beta': 0.08966290785442244, 'center_x': -1.415151144572371, 'center_y': 1.1477598137656373}] source result
+[{'amp': 1, 'R_sersic': 0.1000019382386228, 'n_sersic': 4.0, 'e1': -0.05775540704262545, 'e2': -0.11730559990827916, 'center_x': -1.824952154330616, 'center_y': 1.7969764414675595}, {'amp': 1, 'R_sersic': 4.997730141662156, 'n_sersic': 6.857348308226685, 'e1': -0.05775540704262545, 'e2': -0.11730559990827916, 'center_x': -1.824952154330616, 'center_y': 1.7969764414675595}] lens light result
+[{'ra_image': array([-1.9619124 , -0.96730291]), 'dec_image': array([2.15370037, 0.14777562]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+25589.663759469986 time used for  PSO
+===================
+Converged after 138 iterations!
+Best fit found:  -3084.211309946221 [0.6338978429002325, 0.10132286472655909, 0.09608826730097268, 0.4999883791794766, 7.999673494308946, 0.021355486926817272, -0.22168406295599885, 0.10401517425303645, 0.6906971039233908, 0.15025321970269076, 0.21513137600256468, -1.8128803434199585, 1.8447317412388093, 0.10000253029847807, 7.999826331585442, -2.10613650104927, -1.0544655307958866, 2.0457501629779293, 1.2386022120120255]
+-1.2650579614217476 reduced X^2 of best position
+-3084.211309946221 log likelihood
+4876 effective number of data points
+[{'theta_E': 0.6338978429002325, 'gamma': 2.0, 'e1': 0.15025321970269076, 'e2': 0.21513137600256468, 'center_x': -1.8128803434199585, 'center_y': 1.8447317412388093}, {'gamma_ext': 0.10132286472655909, 'psi_ext': 0.09608826730097268, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.4999883791794766, 'n_sersic': 7.999673494308946, 'e1': 0.021355486926817272, 'e2': -0.22168406295599885, 'center_x': -1.4435961881665142, 'center_y': 1.8513593975122633}, {'amp': 1, 'n_max': -1, 'beta': 0.10401517425303645, 'center_x': -1.4435961881665142, 'center_y': 1.8513593975122633}] source result
+[{'amp': 1, 'R_sersic': 0.6906971039233908, 'n_sersic': 4.0, 'e1': 0.15025321970269076, 'e2': 0.21513137600256468, 'center_x': -1.8128803434199585, 'center_y': 1.8447317412388093}, {'amp': 1, 'R_sersic': 0.10000253029847807, 'n_sersic': 7.999826331585442, 'e1': 0.15025321970269076, 'e2': 0.21513137600256468, 'center_x': -1.8128803434199585, 'center_y': 1.8447317412388093}] lens light result
+[{'ra_image': array([-2.1061365 , -1.05446553]), 'dec_image': array([2.04575016, 1.23860221]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+4551.176296472549 time used for  PSO
+===================
+Converged after 791 iterations!
+Best fit found:  -3618.2253327776602 [0.6353205705364917, 0.001848003522473305, 0.025197656277670573, 0.08735838910904195, 0.5014837942140341, 0.05320952303013305, -0.3409476389474898, 0.09839778532372663, 0.3033395820733196, 0.058060642588555506, -0.17580687107725906, 3.6251955944931527, -3.587072701587082, 4.999995571252866, 2.036694352273146, 3.917778973256363, 3.1307220904070356, -3.1818732694253273, -4.26014282171718]
+-1.1349514845601192 reduced X^2 of best position
+-3618.2253327776602 log likelihood
+6376 effective number of data points
+[{'theta_E': 0.6353205705364917, 'gamma': 2.0, 'e1': 0.058060642588555506, 'e2': -0.17580687107725906, 'center_x': 3.6251955944931527, 'center_y': -3.587072701587082}, {'gamma_ext': 0.001848003522473305, 'psi_ext': 0.025197656277670573, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.08735838910904195, 'n_sersic': 0.5014837942140341, 'e1': 0.05320952303013305, 'e2': -0.3409476389474898, 'center_x': 3.5198425806303946, 'center_y': -3.729478587055385}, {'amp': 1, 'n_max': -1, 'beta': 0.09839778532372663, 'center_x': 3.5198425806303946, 'center_y': -3.729478587055385}] source result
+[{'amp': 1, 'R_sersic': 0.3033395820733196, 'n_sersic': 4.0, 'e1': 0.058060642588555506, 'e2': -0.17580687107725906, 'center_x': 3.6251955944931527, 'center_y': -3.587072701587082}, {'amp': 1, 'R_sersic': 4.999995571252866, 'n_sersic': 2.036694352273146, 'e1': 0.058060642588555506, 'e2': -0.17580687107725906, 'center_x': 3.6251955944931527, 'center_y': -3.587072701587082}] lens light result
+[{'ra_image': array([3.91777897, 3.13072209]), 'dec_image': array([-3.18187327, -4.26014282]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+77845.23436307907 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -5629.9834709376155 and log likelihood after: -5629.9834709376155
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3083.5582967938076 and log likelihood after: -3083.5582967938076
+Computing the PSO ...
+Converged after 279 iterations!
+Best fit found:  -1833.535020651229 [0.553575221310302, 0.12140841691047827, 0.8581283599493326, 0.23892819478068056, 7.909147291147752, 0.49975313737879606, 0.4999912475474219, 0.0954744949804966, 0.10000787380960711, -0.10984848169350798, 0.10490751394179261, 0.7537224039714812, -0.6964961515714789, 1.2637220858294615, 3.481368930548059, 0.32165426246197093, 0.8856232073430043, -0.11535860248324152, -0.9553590796892144]
+-1.0254670137870407 reduced X^2 of best position
+-1833.535020651229 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.553575221310302, 'gamma': 2.0, 'e1': -0.10984848169350798, 'e2': 0.10490751394179261, 'center_x': 0.7537224039714812, 'center_y': -0.6964961515714789}, {'gamma_ext': 0.12140841691047827, 'psi_ext': 0.8581283599493326, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.23892819478068056, 'n_sersic': 7.909147291147752, 'e1': 0.49975313737879606, 'e2': 0.4999912475474219, 'center_x': 0.7155855212020343, 'center_y': -0.5755188010403531}, {'amp': 1, 'n_max': -1, 'beta': 0.0954744949804966, 'center_x': 0.7155855212020343, 'center_y': -0.5755188010403531}] source result
+[{'amp': 1, 'R_sersic': 0.10000787380960711, 'n_sersic': 4.0, 'e1': -0.10984848169350798, 'e2': 0.10490751394179261, 'center_x': 0.7537224039714812, 'center_y': -0.6964961515714789}, {'amp': 1, 'R_sersic': 1.2637220858294615, 'n_sersic': 3.481368930548059, 'e1': -0.10984848169350798, 'e2': 0.10490751394179261, 'center_x': 0.7537224039714812, 'center_y': -0.6964961515714789}] lens light result
+[{'ra_image': array([0.32165426, 0.88562321]), 'dec_image': array([-0.1153586 , -0.95535908]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+19240.47220492363 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3618.22378335055 and log likelihood after: -3618.22378335055
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -1833.5312410928645 and log likelihood after: -1833.5312410928645
+Computing the PSO ...
+Converged after 87 iterations!
+Best fit found:  -1886.444740165899 [0.6540039682766299, 0.02566457982735319, -1.3461758375633444, 0.054397204693927066, 0.5005302400210468, 0.43404879344203634, -0.4999880270716379, 0.10024775771376668, 0.1000012624127787, 0.0242793395773409, -0.33607429258652816, 1.4943620451433606, -1.444288062868729, 0.5278421281107203, 2.262842419724591, 2.042263117610891, 1.0242811786438406, -1.4079144484880897, -2.1593070078584162]
+-1.0550585795111291 reduced X^2 of best position
+-1886.444740165899 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6540039682766299, 'gamma': 2.0, 'e1': 0.0242793395773409, 'e2': -0.33607429258652816, 'center_x': 1.4943620451433606, 'center_y': -1.444288062868729}, {'gamma_ext': 0.02566457982735319, 'psi_ext': -1.3461758375633444, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.054397204693927066, 'n_sersic': 0.5005302400210468, 'e1': 0.43404879344203634, 'e2': -0.4999880270716379, 'center_x': 1.4421569590052625, 'center_y': -1.5351105288480507}, {'amp': 1, 'n_max': -1, 'beta': 0.10024775771376668, 'center_x': 1.4421569590052625, 'center_y': -1.5351105288480507}] source result
+[{'amp': 1, 'R_sersic': 0.1000012624127787, 'n_sersic': 4.0, 'e1': 0.0242793395773409, 'e2': -0.33607429258652816, 'center_x': 1.4943620451433606, 'center_y': -1.444288062868729}, {'amp': 1, 'R_sersic': 0.5278421281107203, 'n_sersic': 2.262842419724591, 'e1': 0.0242793395773409, 'e2': -0.33607429258652816, 'center_x': 1.4943620451433606, 'center_y': -1.444288062868729}] lens light result
+[{'ra_image': array([2.04226312, 1.02428118]), 'dec_image': array([-1.40791445, -2.15930701]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+3476.9571511745453 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -1886.444635742478 and log likelihood after: -1886.444635742478
+Computing the PSO ...
+Converged after 173 iterations!
+Best fit found:  -2111.062368308463 [0.6145196674746902, 4.0131117344998984e-11, -0.41920080465419934, 0.49999999908455856, 0.8515771410868656, 0.0235216160781006, -0.05814114530151045, 0.09983314643830975, 0.10000000008016492, -0.026261914325860742, 0.019514966412486845, 2.59134650773809, -2.6044087851292943, 0.46329790959944744, 2.425665711229513, 2.320604719978166, 3.092856118931123, -2.9922474936879877, -2.0530253080135474]
+-1.18068365117923 reduced X^2 of best position
+-2111.062368308463 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.6145196674746902, 'gamma': 2.0, 'e1': -0.026261914325860742, 'e2': 0.019514966412486845, 'center_x': 2.59134650773809, 'center_y': -2.6044087851292943}, {'gamma_ext': 4.0131117344998984e-11, 'psi_ext': -0.41920080465419934, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.49999999908455856, 'n_sersic': 0.8515771410868656, 'e1': 0.0235216160781006, 'e2': -0.05814114530151045, 'center_x': 2.6751037464740484, 'center_y': -2.4973896043022776}, {'amp': 1, 'n_max': -1, 'beta': 0.09983314643830975, 'center_x': 2.6751037464740484, 'center_y': -2.4973896043022776}] source result
+[{'amp': 1, 'R_sersic': 0.10000000008016492, 'n_sersic': 4.0, 'e1': -0.026261914325860742, 'e2': 0.019514966412486845, 'center_x': 2.59134650773809, 'center_y': -2.6044087851292943}, {'amp': 1, 'R_sersic': 0.46329790959944744, 'n_sersic': 2.425665711229513, 'e1': -0.026261914325860742, 'e2': 0.019514966412486845, 'center_x': 2.59134650773809, 'center_y': -2.6044087851292943}] lens light result
+[{'ra_image': array([2.32060472, 3.09285612]), 'dec_image': array([-2.99224749, -2.05302531]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+3435.7736496925354 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2111.0206542243996 and log likelihood after: -2111.0206542243996
+Warning: All samples (including burn-in) will be saved in backup file '/media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/J154736+824512_emcee_backend_CASSA.h5'.
+Warning: backup file '/media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/J154736+824512_emcee_backend_CASSA.h5' has been reset!
+Converged after 83 iterations!
+Best fit found:  -3084.2071156344946 [0.6338073186279676, 0.10128721985741523, 0.09512945916381312, 0.4999934434562761, 7.9998708870561295, 0.021498773466995146, -0.2214537518384909, 0.10401771075464777, 0.6908956979869023, 0.15024723097479945, 0.2149000306575706, -1.8128654109210074, 1.8447605633764304, 0.10000323810325941, 7.999989800873842, -2.1061102888010494, -1.0544576232574312, 2.045782504574842, 1.2385931782457047]
+-1.265056241031376 reduced X^2 of best position
+-3084.2071156344946 log likelihood
+4876 effective number of data points
+[{'theta_E': 0.6338073186279676, 'gamma': 2.0, 'e1': 0.15024723097479945, 'e2': 0.2149000306575706, 'center_x': -1.8128654109210074, 'center_y': 1.8447605633764304}, {'gamma_ext': 0.10128721985741523, 'psi_ext': 0.09512945916381312, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.4999934434562761, 'n_sersic': 7.9998708870561295, 'e1': 0.021498773466995146, 'e2': -0.2214537518384909, 'center_x': -1.4432507533979484, 'center_y': 1.8510659154483085}, {'amp': 1, 'n_max': -1, 'beta': 0.10401771075464777, 'center_x': -1.4432507533979484, 'center_y': 1.8510659154483085}] source result
+[{'amp': 1, 'R_sersic': 0.6908956979869023, 'n_sersic': 4.0, 'e1': 0.15024723097479945, 'e2': 0.2149000306575706, 'center_x': -1.8128654109210074, 'center_y': 1.8447605633764304}, {'amp': 1, 'R_sersic': 0.10000323810325941, 'n_sersic': 7.999989800873842, 'e1': 0.15024723097479945, 'e2': 0.2149000306575706, 'center_x': -1.8128654109210074, 'center_y': 1.8447605633764304}] lens light result
+[{'ra_image': array([-2.10611029, -1.05445762]), 'dec_image': array([2.0457825 , 1.23859318]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+2944.4247014522552 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3083.5556672115545 and log likelihood after: -3083.5556672115545
+Computing the PSO ...
+Converged after 250 iterations!
+Best fit found:  -2065.2383006247237 [0.7839799270296346, 4.683184012917637e-10, 0.3284474503195406, 0.3532278703560976, 0.9206246714821067, -0.14938800484641027, 0.49999992442015667, 0.10273778646599521, 0.10530240256216931, -0.08138749751402082, -0.0609654735666622, -0.4264403962413453, 0.3190657728151393, 0.75051080086446, 0.6782430736370639, 0.44210920362908, -0.9280161520945927, 0.6793594912130065, -0.130696261952396]
+-1.1550549779780335 reduced X^2 of best position
+-2065.2383006247237 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.7839799270296346, 'gamma': 2.0, 'e1': -0.08138749751402082, 'e2': -0.0609654735666622, 'center_x': -0.4264403962413453, 'center_y': 0.3190657728151393}, {'gamma_ext': 4.683184012917637e-10, 'psi_ext': 0.3284474503195406, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.3532278703560976, 'n_sersic': 0.9206246714821067, 'e1': -0.14938800484641027, 'e2': 0.49999992442015667, 'center_x': -0.30715747298539164, 'center_y': 0.3760923933394058}, {'amp': 1, 'n_max': -1, 'beta': 0.10273778646599521, 'center_x': -0.30715747298539164, 'center_y': 0.3760923933394058}] source result
+[{'amp': 1, 'R_sersic': 0.10530240256216931, 'n_sersic': 4.0, 'e1': -0.08138749751402082, 'e2': -0.0609654735666622, 'center_x': -0.4264403962413453, 'center_y': 0.3190657728151393}, {'amp': 1, 'R_sersic': 0.75051080086446, 'n_sersic': 0.6782430736370639, 'e1': -0.08138749751402082, 'e2': -0.0609654735666622, 'center_x': -0.4264403962413453, 'center_y': 0.3190657728151393}] lens light result
+[{'ra_image': array([ 0.4421092 , -0.92801615]), 'dec_image': array([ 0.67935949, -0.13069626]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+12074.415001630783 time used for  PSO
+===================
+Converged after 82 iterations!
+Best fit found:  -1833.5261732347074 [0.5538075717821987, 0.12169267156690504, 0.8580545050277839, 0.23879520084149808, 7.8246853136955865, 0.4999974971265086, 0.49998645986137735, 0.09547751896521599, 0.10000130576198882, -0.11016114652131916, 0.10467039361186072, 0.753738957899664, -0.6965140006416957, 1.2639293293031646, 3.481673948754938, 0.32164794581872036, 0.8855997881466594, -0.11533130803930097, -0.9553783966023064]
+-1.0254620655675097 reduced X^2 of best position
+-1833.5261732347074 log likelihood
+3576 effective number of data points
+[{'theta_E': 0.5538075717821987, 'gamma': 2.0, 'e1': -0.11016114652131916, 'e2': 0.10467039361186072, 'center_x': 0.753738957899664, 'center_y': -0.6965140006416957}, {'gamma_ext': 0.12169267156690504, 'psi_ext': 0.8580545050277839, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.23879520084149808, 'n_sersic': 7.8246853136955865, 'e1': 0.4999974971265086, 'e2': 0.49998645986137735, 'center_x': 0.7157896879767173, 'center_y': -0.5756422563397819}, {'amp': 1, 'n_max': -1, 'beta': 0.09547751896521599, 'center_x': 0.7157896879767173, 'center_y': -0.5756422563397819}] source result
+[{'amp': 1, 'R_sersic': 0.10000130576198882, 'n_sersic': 4.0, 'e1': -0.11016114652131916, 'e2': 0.10467039361186072, 'center_x': 0.753738957899664, 'center_y': -0.6965140006416957}, {'amp': 1, 'R_sersic': 1.2639293293031646, 'n_sersic': 3.481673948754938, 'e1': -0.11016114652131916, 'e2': 0.10467039361186072, 'center_x': 0.753738957899664, 'center_y': -0.6965140006416957}] lens light result
+[{'ra_image': array([0.32164795, 0.88559979]), 'dec_image': array([-0.11533131, -0.9553784 ]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+2952.3485662937164 time used for  PSO
+===================
+Computing the MCMC...
+Number of walkers =  152
+Burn-in iterations:  0
+Sampling iterations (in current run): 10
+1124.431842327118 time taken for MCMC sampling
+[DONE] J154736+824512
+✅ J154736+824512
+iteration of step 0 gave best reconstruction.
+log likelihood before: -2064.5828141364364 and log likelihood after: -2064.5828141364364
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -1833.5194508756006 and log likelihood after: -1833.5194508756006
+Computing the PSO ...
+Converged after 441 iterations!
+Best fit found:  -4525.541902658306 [1.0821440825632613, 0.0193009463144489, 0.12639610719187996, 0.49999993469210974, 0.5000012535162315, 0.05735517555435105, 0.26778849521070897, 0.10057785275162119, 0.868340396698438, -0.06278508548736034, 0.06374631802344563, 4.500531703422044, -4.465040802542185, 0.5235716041949042, 0.5094680653220044, 4.897693742302851, 3.097397355741131, -4.843089401219253, -3.560762764439084]
+-1.1207384602918042 reduced X^2 of best position
+-4525.541902658306 log likelihood
+8076 effective number of data points
+[{'theta_E': 1.0821440825632613, 'gamma': 2.0, 'e1': -0.06278508548736034, 'e2': 0.06374631802344563, 'center_x': 4.500531703422044, 'center_y': -4.465040802542185}, {'gamma_ext': 0.0193009463144489, 'psi_ext': 0.12639610719187996, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.49999993469210974, 'n_sersic': 0.5000012535162315, 'e1': 0.05735517555435105, 'e2': 0.26778849521070897, 'center_x': 4.001291893270196, 'center_y': -4.225850585534584}, {'amp': 1, 'n_max': -1, 'beta': 0.10057785275162119, 'center_x': 4.001291893270196, 'center_y': -4.225850585534584}] source result
+[{'amp': 1, 'R_sersic': 0.868340396698438, 'n_sersic': 4.0, 'e1': -0.06278508548736034, 'e2': 0.06374631802344563, 'center_x': 4.500531703422044, 'center_y': -4.465040802542185}, {'amp': 1, 'R_sersic': 0.5235716041949042, 'n_sersic': 0.5094680653220044, 'e1': -0.06278508548736034, 'e2': 0.06374631802344563, 'center_x': 4.500531703422044, 'center_y': -4.465040802542185}] lens light result
+[{'ra_image': array([4.89769374, 3.09739736]), 'dec_image': array([-4.8430894 , -3.56076276]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+37319.47951960564 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -4525.4948202289725 and log likelihood after: -4525.4948202289725
+Computing the PSO ...
+Converged after 103 iterations!
+Best fit found:  -5629.703074582915 [1.1958490684718819, 0.06586788053152545, -0.21588065575373835, 0.3022809030369618, 0.5000636045078867, -0.013059000887810831, -0.26138668680433497, 0.08965614740358353, 0.10000088695849871, -0.057785048802801796, -0.117716782498882, -1.824949352246481, 1.79698129966385, 4.997711968937431, 6.8473354664397705, -1.9619943935666366, -0.9673406823073287, 2.153625692322554, 0.14778017689985395]
+-1.1286493734127736 reduced X^2 of best position
+-5629.703074582915 log likelihood
+9976 effective number of data points
+[{'theta_E': 1.1958490684718819, 'gamma': 2.0, 'e1': -0.057785048802801796, 'e2': -0.117716782498882, 'center_x': -1.824949352246481, 'center_y': 1.79698129966385}, {'gamma_ext': 0.06586788053152545, 'psi_ext': -0.21588065575373835, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.3022809030369618, 'n_sersic': 0.5000636045078867, 'e1': -0.013059000887810831, 'e2': -0.26138668680433497, 'center_x': -1.4149163179245225, 'center_y': 1.147818545627942}, {'amp': 1, 'n_max': -1, 'beta': 0.08965614740358353, 'center_x': -1.4149163179245225, 'center_y': 1.147818545627942}] source result
+[{'amp': 1, 'R_sersic': 0.10000088695849871, 'n_sersic': 4.0, 'e1': -0.057785048802801796, 'e2': -0.117716782498882, 'center_x': -1.824949352246481, 'center_y': 1.79698129966385}, {'amp': 1, 'R_sersic': 4.997711968937431, 'n_sersic': 6.8473354664397705, 'e1': -0.057785048802801796, 'e2': -0.117716782498882, 'center_x': -1.824949352246481, 'center_y': 1.79698129966385}] lens light result
+[{'ra_image': array([-1.96199439, -0.96734068]), 'dec_image': array([2.15362569, 0.14778018]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+5321.63782787323 time used for  PSO
+===================
+Converged after 212 iterations!
+Best fit found:  -10423.913607213499 [1.0079627203096353, 4.998465845907701e-13, 0.06482988011298613, 0.4558443663329058, 1.0411222702367198, 0.06374469452253664, 0.34316053304453664, 0.09921294226186998, 0.9837650292350834, 0.0633146612741484, -0.15686534159236115, 3.3510392386632226, -3.2862890587502283, 0.9253132413127193, 0.500000000231566, 2.370614018126027, 3.9760438145733485, -4.297800332219354, -3.0119424681422697]
+-2.0897982372120087 reduced X^2 of best position
+-10423.913607213499 log likelihood
+9976 effective number of data points
+[{'theta_E': 1.0079627203096353, 'gamma': 2.0, 'e1': 0.0633146612741484, 'e2': -0.15686534159236115, 'center_x': 3.3510392386632226, 'center_y': -3.2862890587502283}, {'gamma_ext': 4.998465845907701e-13, 'psi_ext': 0.06482988011298613, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.4558443663329058, 'n_sersic': 1.0411222702367198, 'e1': 0.06374469452253664, 'e2': 0.34316053304453664, 'center_x': 3.0768422917474, 'center_y': -3.515365174607476}, {'amp': 1, 'n_max': -1, 'beta': 0.09921294226186998, 'center_x': 3.0768422917474, 'center_y': -3.515365174607476}] source result
+[{'amp': 1, 'R_sersic': 0.9837650292350834, 'n_sersic': 4.0, 'e1': 0.0633146612741484, 'e2': -0.15686534159236115, 'center_x': 3.3510392386632226, 'center_y': -3.2862890587502283}, {'amp': 1, 'R_sersic': 0.9253132413127193, 'n_sersic': 0.500000000231566, 'e1': 0.0633146612741484, 'e2': -0.15686534159236115, 'center_x': 3.3510392386632226, 'center_y': -3.2862890587502283}] lens light result
+[{'ra_image': array([2.37061402, 3.97604381]), 'dec_image': array([-4.29780033, -3.01194247]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+7540.2746052742 time used for  PSO
+===================
+Converged after 138 iterations!
+Best fit found:  -3675.324581072547 [0.6191879772296334, 0.15805745999525495, 0.2574148250202893, 0.41257231264690664, 0.5070704842203277, -0.30865431315854464, -0.0531063956508768, 0.09697650034353335, 0.10000002215564509, 0.3080456286860127, -0.2858332973445966, 1.348618635042078, -1.304615529964407, 0.6648266669760906, 2.262217898757558, 0.977835658065831, 2.117803921687104, -1.3306481497164249, -0.6368826732988888]
+-1.1528621647028066 reduced X^2 of best position
+-3675.324581072547 log likelihood
+6376 effective number of data points
+[{'theta_E': 0.6191879772296334, 'gamma': 2.0, 'e1': 0.3080456286860127, 'e2': -0.2858332973445966, 'center_x': 1.348618635042078, 'center_y': -1.304615529964407}, {'gamma_ext': 0.15805745999525495, 'psi_ext': 0.2574148250202893, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.41257231264690664, 'n_sersic': 0.5070704842203277, 'e1': -0.30865431315854464, 'e2': -0.0531063956508768, 'center_x': 1.4727197428775982, 'center_y': -1.399082785659354}, {'amp': 1, 'n_max': -1, 'beta': 0.09697650034353335, 'center_x': 1.4727197428775982, 'center_y': -1.399082785659354}] source result
+[{'amp': 1, 'R_sersic': 0.10000002215564509, 'n_sersic': 4.0, 'e1': 0.3080456286860127, 'e2': -0.2858332973445966, 'center_x': 1.348618635042078, 'center_y': -1.304615529964407}, {'amp': 1, 'R_sersic': 0.6648266669760906, 'n_sersic': 2.262217898757558, 'e1': 0.3080456286860127, 'e2': -0.2858332973445966, 'center_x': 1.348618635042078, 'center_y': -1.304615529964407}] lens light result
+[{'ra_image': array([0.97783566, 2.11780392]), 'dec_image': array([-1.33064815, -0.63688267]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+8740.690012931824 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -5629.702756276833 and log likelihood after: -5629.702756276833
+Computing the PSO ...
+Converged after 87 iterations!
+Best fit found:  -3084.2060336762634 [0.633804979701829, 0.10128999356370813, 0.09514612888404066, 0.4999952184803075, 7.999943909584806, 0.021492929860854937, -0.2208039502388729, 0.10401830397531091, 0.6909453595912451, 0.15026130696728118, 0.21488271221529665, -1.8128700494058443, 1.8447603092816298, 0.10000026418497593, 7.999957003362592, -2.106116463750246, -1.0544515447029899, 2.045768239307993, 1.2385837759626481]
+-1.2650557972421097 reduced X^2 of best position
+-3084.2060336762634 log likelihood
+4876 effective number of data points
+[{'theta_E': 0.633804979701829, 'gamma': 2.0, 'e1': 0.15026130696728118, 'e2': 0.21488271221529665, 'center_x': -1.8128700494058443, 'center_y': 1.8447603092816298}, {'gamma_ext': 0.10128999356370813, 'psi_ext': 0.09514612888404066, 'ra_0': 0, 'dec_0': 0}] lens result
+[{'amp': 1, 'R_sersic': 0.4999952184803075, 'n_sersic': 7.999943909584806, 'e1': 0.021492929860854937, 'e2': -0.2208039502388729, 'center_x': -1.4432481690099501, 'center_y': 1.8510702629670304}, {'amp': 1, 'n_max': -1, 'beta': 0.10401830397531091, 'center_x': -1.4432481690099501, 'center_y': 1.8510702629670304}] source result
+[{'amp': 1, 'R_sersic': 0.6909453595912451, 'n_sersic': 4.0, 'e1': 0.15026130696728118, 'e2': 0.21488271221529665, 'center_x': -1.8128700494058443, 'center_y': 1.8447603092816298}, {'amp': 1, 'R_sersic': 0.10000026418497593, 'n_sersic': 7.999957003362592, 'e1': 0.15026130696728118, 'e2': 0.21488271221529665, 'center_x': -1.8128700494058443, 'center_y': 1.8447603092816298}] lens light result
+[{'ra_image': array([-2.10611646, -1.05445154]), 'dec_image': array([2.04576824, 1.23858378]), 'point_amp': array([1., 1.])}] point source result
+[] tracer source result
+{} special param result
+2526.314689397812 time used for  PSO
+===================
+iteration of step 0 gave best reconstruction.
+log likelihood before: -10400.92834021099 and log likelihood after: -10400.92834021099
+Computing the PSO ...
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3675.256751201755 and log likelihood after: -3675.256751201755
+Warning: All samples (including burn-in) will be saved in backup file '/media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/J2147-1340_emcee_backend_CASSA.h5'.
+Warning: backup file '/media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/J2147-1340_emcee_backend_CASSA.h5' has been reset!
+iteration of step 0 gave best reconstruction.
+log likelihood before: -3083.5481391893827 and log likelihood after: -3083.5481391893827
+Warning: All samples (including burn-in) will be saved in backup file '/media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/J0329-0208_emcee_backend_CASSA.h5'.
+Warning: backup file '/media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/J0329-0208_emcee_backend_CASSA.h5' has been reset!
