@@ -1,1 +1,41 @@
 [START] J2015+0707
+[FAILED] J2015+0707
+Traceback (most recent call last):
+  File "/media/plato/nihal/github/HST_Gap/Modelling/3_model_doubles_parallel.py", line 89, in process_lens
+    processor.swim(
+  File "/home/nihal/.local/lib/python3.12/site-packages/dolphin/processor/core.py", line 92, in swim
+    fit_output = fitting_sequence.fit_sequence(fitting_kwargs_list)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nihal/.local/lib/python3.12/site-packages/lenstronomy/Workflow/fitting_sequence.py", line 123, in fit_sequence
+    self.psf_iteration(**kwargs)
+  File "/home/nihal/.local/lib/python3.12/site-packages/lenstronomy/Workflow/fitting_sequence.py", line 605, in psf_iteration
+    kwargs_psf = psf_iter.update_iterative(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nihal/.local/lib/python3.12/site-packages/lenstronomy/Workflow/psf_fitting.py", line 131, in update_iterative
+    kwargs_psf_new, logL_after, error_map = self.update_psf(
+                                            ^^^^^^^^^^^^^^^^
+  File "/home/nihal/.local/lib/python3.12/site-packages/lenstronomy/Workflow/psf_fitting.py", line 478, in update_psf
+    logL_after, _ = self._image_model_class.likelihood_data_given_model(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nihal/.local/lib/python3.12/site-packages/lenstronomy/ImSim/MultiBand/single_band_multi_model.py", line 359, in likelihood_data_given_model
+    logL, param = ImageLinearFit.likelihood_data_given_model(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nihal/.local/lib/python3.12/site-packages/lenstronomy/ImSim/image_linear_solve.py", line 233, in likelihood_data_given_model
+    im_sim, model_error, cov_matrix, param = ImageLinearFit.image_linear_solve(
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nihal/.local/lib/python3.12/site-packages/lenstronomy/ImSim/image_linear_solve.py", line 127, in image_linear_solve
+    param, cov_param, wls_model = de_lens.get_param_WLS(
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nihal/.local/lib/python3.12/site-packages/lenstronomy/ImSim/de_lens.py", line 31, in get_param_WLS
+    if np.linalg.cond(M) < 5 / sys.float_info.epsilon:
+       ^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/dolphin/lib/python3.12/site-packages/numpy/linalg/linalg.py", line 1786, in cond
+    s = svd(x, compute_uv=False)
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/dolphin/lib/python3.12/site-packages/numpy/linalg/linalg.py", line 1693, in svd
+    s = gufunc(a, signature=signature, extobj=extobj)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/envs/dolphin/lib/python3.12/site-packages/numpy/linalg/linalg.py", line 121, in _raise_linalgerror_svd_nonconvergence
+    raise LinAlgError("SVD did not converge")
+numpy.linalg.LinAlgError: SVD did not converge
+
