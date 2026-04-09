@@ -48,7 +48,7 @@ fitting:
   pso_settings:
     num_particle: 100
     num_iteration: 5000
-    threadCount: 7
+    threadCount: 9
   psf_iteration: true
   psf_iteration_settings:
     stacking_method: median
@@ -64,7 +64,7 @@ fitting:
     n_burn: 0
     n_run: 10
     walkerRatio: 8
-    threadCount: 7
+    threadCount: 9
     progress: true
     backend_filename: /media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/J2015+0707_emcee_backend_CASSA.h5
     start_from_backend: false

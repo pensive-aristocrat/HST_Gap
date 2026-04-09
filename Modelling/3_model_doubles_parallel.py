@@ -15,17 +15,13 @@ log_dir = os.path.join(io_directory_path, "logs")
 os.makedirs(log_dir, exist_ok=True)
 
 lens_names = [
-"SDSSJ1458-0202",
-"J2015+0707",
 "DECALSJ0446-3102",
-"J2146-0047",
 "J0028+0631",
-"J2132+2603",
 "J1307+0642",
-"J0643+2725",
-"J0628-7448",
+"J2015+0707",
+"J2132+2603",
+"SDSSJ1458-0202",
 "VDESJ0404-3625",
-"J0904+3343",
 ]
 
 
