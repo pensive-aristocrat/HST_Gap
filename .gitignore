@@ -4,3 +4,78 @@ Row_wise_paper_plotting.ipynb
 checking_lens.ipynb
 Modelling/5_start_from_backend.ipynb
 papar_plotting.ipynb
+shear_theta_gamma_values.csv
+theta_gamma_values.csv
+dolphin/outputs
+dolphin/HPCC
+Paper/AB_mag_F814W_quad copy.csv
+Paper/AB_mag_F814W_quad.csv
+Paper/STRIDES_lens_light_results_with_errors.csv
+Paper/STRIDES_lens_mass_results_with_errors.csv
+Paper/chi2_plots.png
+Paper/comparison_plots.pdf
+Paper/distribution_real_vs_mock.pdf
+Paper/double_mock_lenses_params.csv
+Paper/double_models_1.pdf
+Paper/double_models_2.pdf
+Paper/double_models_3.pdf
+Paper/double_models_4.pdf
+Paper/doubles_lens_light.csv
+Paper/doubles_mass.csv
+Paper/doubles_source.csv
+Paper/magnification_quads.csv
+Paper/magnifications.csv
+Paper/quad_mock_lenses_params.csv
+Paper/quad_models_1.pdf
+Paper/quads_chi2_kde.pdf
+Paper/quads_lens_light.csv
+Paper/quads_mass.csv
+Paper/quads_source.csv
+Paper/real_vs_mock_distributions.pdf
+Paper/real_vs_mock_distributions.png
+Paper/real_vs_mock_publication_style.pdf
+Paper/real_vs_mock_publication_style.png
+Row_wise_paper_plotting.ipynb
+distributions.ipynb
+einstein_radii_parameter_grid.gif
+lens_parameter_grid.gif
+mass_vs_light_parameter_grid.gif
+output_Nautilus.txt
+output_mcmc.txt
+outputlog.txt
+papar_plotting.ipynb
+pso_animation.gif
+shear_theta_gamma_values.csv
+theta_gamma_values.csv
+dolphin/outputs
+# IDE
+.vscode/
+
+# HDF5 outputs and MCMC backends
+dolphin/outputs/*.h5
+dolphin/settings/emcee_backend/*.h5
+dolphin/settings/nautilus_backend/
+
+# Logs
+dolphin/logs/*.log
+dolphin/logs/*.txt
+
+# Masks (regenerated data)
+dolphin/settings/masks/*.npy
+
+# Misc generated files
+dolphin/cutout_edge_check_results.csv
+Preprocessing/Fig_1_lens_segmentation.pdf
+Modelling/3_model_doubles_MCMC.py
+Modelling/3_model_doubles_Nautilus.py
+# IDE
+.vscode/
+
+# HDF5 outputs and MCMC backends
+dolphin/outputs/*.h5
+dolphin/settings/emcee_backend/*.h5
+dolphin/settings/nautilus_backend/
+
+# Logs
+dolphin/logs/*.log
+dolphin/logs/*.txt

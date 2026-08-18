@@ -1,85 +1,51 @@
 lens_name: J0907+6224
-band:
-- F814W
+band: [F814W]
 model:
-  lens:
-  - SIE
-  - SHEAR_GAMMA_PSI
-  lens_light:
-  - SERSIC_ELLIPSE
-  - SERSIC_ELLIPSE
-  source_light:
-  - SERSIC_ELLIPSE
-  - SHAPELETS
-  point_source:
-  - LENSED_POSITION
-lens_option:
-  centroid_init:
-  - 0.20743550596153026
-  - -0.25736951702087385
+  lens: [SIE, SHEAR_GAMMA_PSI]
+  lens_light: [SERSIC_ELLIPSE, SERSIC_ELLIPSE]
+  source_light: [SERSIC_ELLIPSE, SHAPELETS]
+  point_source: [LENSED_POSITION]
+lens_options:
+  centroid_init: [0.20743550596153026, -0.25736951702087385]
   centroid_bound: 0.2
-lens_light_option:
+lens_light_options:
   fix:
-    0:
-      n_sersic: 4.0
-source_light_option:
-  n_max:
-  - -1
-point_source_option:
-  ra_init:
-  - 0.6836637645834638
-  - -1.1342211655475283
-  dec_init:
-  - -0.7324554520788544
-  - 0.9130822657515729
+    0: {n_sersic: 4.0}
+source_light_options:
+  n_max: [-1]
+point_source_options:
+  ra_init: [0.6836637645834638, -1.1342211655475283]
+  dec_init: [-0.7324554520788544, 0.9130822657515729]
   bound: 0.2
 satellites:
   centroid_init: []
   centroid_bound: 0.25
 guess_params:
   lens:
-    0:
-      theta_E: 1.2265652919150787
-numeric_option:
-  supersampling_factor:
-  - 3
+    0: {theta_E: 1.2265652919150787}
+numeric_options:
+  supersampling_factor: [3]
 fitting:
   pso: true
-  pso_settings:
-    num_particle: 100
-    num_iteration: 3000
-    threadCount: 1
+  pso_settings: {num_particle: 100, num_iteration: 1000, threadCount: 10}
   psf_iteration: true
-  psf_iteration_settings:
-    stacking_method: median
-    num_iter: 200
-    psf_iter_factor: 0.5
-    keep_psf_variance_map: true
-    psf_symmetry: 4
-    block_center_neighbour: 1.226019983523916
-    error_map_radius: 1.226019983523916
+  psf_iteration_settings: {stacking_method: median, num_iter: 1000, 
+      psf_iter_factor: 0.5, keep_psf_variance_map: true, psf_symmetry: 4, 
+      block_center_neighbour: 1.226019983523916, error_map_radius: 
+      1.226019983523916}
   sampling: true
   sampler: emcee
-  sampler_settings:
-    n_burn: 0
-    n_run: 10
-    walkerRatio: 8
-    threadCount: 1
-    progress: true
-    backend_filename: /media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/J0907+6224_emcee_backend_CASSA.h5
-    start_from_backend: false
-    init_samples: null
-mask:
-  provided: true
+  sampler_settings: {n_burn: 0, n_run: 15000, walkerRatio: 8, threadCount: 40, 
+      progress: true, backend_filename: 
+      /media/plato/nihal/github/HST_Gap/dolphin/settings/emcee_backend/J0907+6224_emcee_latest.h5,
+    start_from_backend: false, init_samples: null}
+mask: {provided: true}
 kwargs_constraints:
   joint_lens_with_light: [[0, 0, [center_x, center_y, e1, e2]]]
   joint_lens_light_with_lens_light: [[0, 1, [center_x, center_y, e1, e2]]]
   joint_source_with_point_source: [[0, 0, [center_x, center_y]]]
   num_point_source_list: [2]
   solver_type: NONE
-kwargs_likelihood:
-  check_bounds: true
-  force_no_add_image: true
-  source_position_likelihood: true
-  source_position_tolerance: 0.001
-  source_position_sigma: 0.0001
+kwargs_likelihood: {check_bounds: true, force_no_add_image: true, 
+    source_position_likelihood: true, source_position_tolerance: 0.001, 
+    source_position_sigma: 0.0001}
