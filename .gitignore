@@ -79,3 +79,4 @@ dolphin/settings/nautilus_backend/
 # Logs
 dolphin/logs/*.log
 dolphin/logs/*.txt
+Modelling/corner_subset.png
