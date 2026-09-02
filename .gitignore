@@ -79,4 +79,9 @@ dolphin/settings/nautilus_backend/
 # Logs
 dolphin/logs/*.log
 dolphin/logs/*.txt
+Modelling/corner_subset.png/Paper/comparison_plots_AA.pdf
+/Paper/comparison_plots_AA.png
+/Paper/distribution_real_vs_mock_AA.pdf
+/Paper/quads_chi2f_kde.pdf
 Modelling/corner_subset.png
+Paper/comparison_plots_AA.pdf
